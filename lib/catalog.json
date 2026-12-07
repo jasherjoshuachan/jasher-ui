@@ -5,7 +5,26 @@
   "block": "arc-scroll-testimonials-demo",
   "category": "testimonials",
   "file": "components/arc-scroll-testimonials-demo.tsx",
-  "star": false
+  "star": false,
+  "summary": "Testimonial cards for a revenue-ops tool that drift along an arc as you scroll, with dot pagination.",
+  "tone": [
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic"
+  ],
+  "bestFor": [
+   "saas",
+   "b2b-service",
+   "analytics"
+  ],
+  "motion": "strong",
+  "density": "airy",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "unclear: entirely blank card, probably scroll-driven animation not started"
  },
  {
   "slug": "keyframeui--expanding-hero-demo",
@@ -13,7 +32,27 @@
   "block": "expanding-hero-demo",
   "category": "hero",
   "file": "components/expanding-hero-demo.tsx",
-  "star": false
+  "star": false,
+  "summary": "Giant headline with an inline media pill that expands on scroll, for a motion design studio, with one CTA.",
+  "tone": [
+   "bold",
+   "editorial"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic",
+   "photo"
+  ],
+  "bestFor": [
+   "agency",
+   "studio-portfolio"
+  ],
+  "motion": "strong",
+  "density": "airy",
+  "copyHeavy": false,
+  "needsImages": true,
+  "mobile": "minor",
+  "mobileNote": "unclear: only a small title shown, rest of card empty"
  },
  {
   "slug": "keyframeui--expanding-hero-event-demo",
@@ -21,7 +60,24 @@
   "block": "expanding-hero-event-demo",
   "category": "hero",
   "file": "components/expanding-hero-event-demo.tsx",
-  "star": false
+  "star": false,
+  "summary": "Conference hero with huge 'Config 2026' type and a gradient pill that expands on scroll; date chip, location tag, ticket CTA.",
+  "tone": [
+   "bold"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic"
+  ],
+  "bestFor": [
+   "event"
+  ],
+  "motion": "strong",
+  "density": "airy",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "unclear: card mostly empty below the intro"
  },
  {
   "slug": "keyframeui--expanding-hero-product-demo",
@@ -29,7 +85,27 @@
   "block": "expanding-hero-product-demo",
   "category": "hero",
   "file": "components/expanding-hero-product-demo.tsx",
-  "star": false
+  "star": false,
+  "summary": "Product hero where an inline stat card inside the headline expands on scroll into a fuller product mockup; two CTAs.",
+  "tone": [
+   "bold",
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic",
+   "product-mockup"
+  ],
+  "bestFor": [
+   "saas",
+   "dashboard-app"
+  ],
+  "motion": "strong",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "unclear: card mostly empty, CTA offset to the right"
  },
  {
   "slug": "keyframeui--odometer-pricing-demo",
@@ -37,7 +113,28 @@
   "block": "odometer-pricing-demo",
   "category": "pricing",
   "file": "components/odometer-pricing-demo.tsx",
-  "star": false
+  "star": false,
+  "summary": "Three-tier pricing cards with monthly/yearly toggle, dark highlighted Pro card and odometer-style rolling prices.",
+  "tone": [
+   "minimal",
+   "corporate"
+  ],
+  "theme": "mixed",
+  "visuals": [
+   "typographic",
+   "icons"
+  ],
+  "bestFor": [
+   "saas",
+   "dev-tool",
+   "b2b-service"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "keyframeui--odometer-stats-demo",
@@ -45,7 +142,28 @@
   "block": "odometer-stats-demo",
   "category": "stats",
   "file": "components/odometer-stats-demo.tsx",
-  "star": false
+  "star": false,
+  "summary": "Stats strip with four big numbers that count up with an odometer effect and a Replay button.",
+  "tone": [
+   "minimal",
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic",
+   "data-viz"
+  ],
+  "bestFor": [
+   "saas",
+   "analytics",
+   "fintech"
+  ],
+  "motion": "light",
+  "density": "airy",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "broken",
+  "mobileNote": "odometer digit columns overlap heading and stat labels, illegible"
  },
  {
   "slug": "keyframeui--slice-gallery-hero-demo",
@@ -53,7 +171,27 @@
   "block": "slice-gallery-hero-demo",
   "category": "hero",
   "file": "components/slice-gallery-hero-demo.tsx",
-  "star": false
+  "star": false,
+  "summary": "Travel hero with a 'Go somewhere quiet' headline over a horizontal accordion of destination photo slices that expand on hover.",
+  "tone": [
+   "editorial",
+   "warm"
+  ],
+  "theme": "light",
+  "visuals": [
+   "photo",
+   "typographic"
+  ],
+  "bestFor": [
+   "travel",
+   "consumer-app"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": false,
+  "needsImages": true,
+  "mobile": "minor",
+  "mobileNote": "text flush to screen edge with no padding, gallery missing"
  },
  {
   "slug": "keyframeui--sticky-deck-pricing-demo",
@@ -61,7 +199,26 @@
   "block": "sticky-deck-pricing-demo",
   "category": "pricing",
   "file": "components/sticky-deck-pricing-demo.tsx",
-  "star": false
+  "star": false,
+  "summary": "Pricing section where plan cards stack as a sticky deck while scrolling; Starter card shown with a coloured card peeking below.",
+  "tone": [
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic",
+   "icons"
+  ],
+  "bestFor": [
+   "saas",
+   "dev-tool"
+  ],
+  "motion": "strong",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "Pro card faded out, likely mid-animation"
  },
  {
   "slug": "keyframeui--tilt-card-feature-grid-demo",
@@ -69,7 +226,26 @@
   "block": "tilt-card-feature-grid-demo",
   "category": "features",
   "file": "components/tilt-card-feature-grid-demo.tsx",
-  "star": false
+  "star": false,
+  "summary": "Two-by-two grid of small feature cards with a pointer-following 3D tilt, label and short copy.",
+  "tone": [
+   "minimal",
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic"
+  ],
+  "bestFor": [
+   "saas",
+   "dev-tool"
+  ],
+  "motion": "light",
+  "density": "airy",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "cards and heading flush to screen edges, no side padding"
  },
  {
   "slug": "keyframeui--tilt-card-pricing-demo",
@@ -77,7 +253,25 @@
   "block": "tilt-card-pricing-demo",
   "category": "pricing",
   "file": "components/tilt-card-pricing-demo.tsx",
-  "star": false
+  "star": false,
+  "summary": "Three-column pricing with a dark raised middle Pro plan and tilt-on-hover cards; plain bullet lists.",
+  "tone": [
+   "minimal"
+  ],
+  "theme": "mixed",
+  "visuals": [
+   "typographic"
+  ],
+  "bestFor": [
+   "saas",
+   "dev-tool"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "broken",
+  "mobileNote": "Pro card is dark with near-invisible dark text, illegible"
  },
  {
   "slug": "keyframeui--autopilot-hero",
@@ -85,7 +279,29 @@
   "block": "autopilot-hero",
   "category": "hero",
   "file": "components/autopilot-hero.tsx",
-  "star": false
+  "star": false,
+  "summary": "Full SaaS landing hero for an AI on-call engineer: nav, badge, big headline, two CTAs, and an animated incident-to-fix product mockup with a step timeline.",
+  "tone": [
+   "technical",
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "typographic",
+   "icons"
+  ],
+  "bestFor": [
+   "ai-agent",
+   "dev-tool",
+   "saas"
+  ],
+  "motion": "strong",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "keyframeui--dot-rail-header-demo",
@@ -93,7 +309,26 @@
   "block": "dot-rail-header-demo",
   "category": "nav-logos",
   "file": "components/dot-rail-header-demo.tsx",
-  "star": false
+  "star": false,
+  "summary": "Header nav for a print studio with a dotted halftone rail that highlights the active link; serif headline with blue italic accent.",
+  "tone": [
+   "editorial",
+   "warm"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic"
+  ],
+  "bestFor": [
+   "studio-portfolio",
+   "agency"
+  ],
+  "motion": "light",
+  "density": "airy",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "keyframeui--echo-reel-footer-demo",
@@ -101,7 +336,26 @@
   "block": "echo-reel-footer-demo",
   "category": "footer",
   "file": "components/echo-reel-footer-demo.tsx",
-  "star": true
+  "star": true,
+  "summary": "Studio footer with a giant wordmark layered over ghost nav words that shift on hover, plus contact links.",
+  "tone": [
+   "bold",
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic"
+  ],
+  "bestFor": [
+   "agency",
+   "studio-portfolio"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "footer links cramped ('Journal Contact' touching)"
  },
  {
   "slug": "keyframeui--golden-hour-cta-demo",
@@ -109,7 +363,27 @@
   "block": "golden-hour-cta-demo",
   "category": "cta",
   "file": "components/golden-hour-cta-demo.tsx",
-  "star": false
+  "star": false,
+  "summary": "Newsletter signup CTA over an illustrated sunset landscape with a rounded email field.",
+  "tone": [
+   "warm",
+   "editorial"
+  ],
+  "theme": "mixed",
+  "visuals": [
+   "illustration",
+   "typographic"
+  ],
+  "bestFor": [
+   "consumer-app",
+   "travel"
+  ],
+  "motion": "light",
+  "density": "airy",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "broken",
+  "mobileNote": "white text on light grey grain background, illegible"
  },
  {
   "slug": "keyframeui--pricing-dock-compare-demo",
@@ -117,7 +391,28 @@
   "block": "pricing-dock-compare-demo",
   "category": "pricing",
   "file": "components/pricing-dock-compare-demo.tsx",
-  "star": false
+  "star": false,
+  "summary": "Comparison section with three plan cards (ours highlighted vs two competitors) that dock and follow hover; lots of bullets.",
+  "tone": [
+   "corporate",
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic",
+   "icons"
+  ],
+  "bestFor": [
+   "saas",
+   "dev-tool",
+   "b2b-service"
+  ],
+  "motion": "light",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "broken",
+  "mobileNote": "left side text clipped ('orthlight', 'eviews'), bullets cut off"
  },
  {
   "slug": "keyframeui--pricing-dock-demo",
@@ -125,7 +420,28 @@
   "block": "pricing-dock-demo",
   "category": "pricing",
   "file": "components/pricing-dock-demo.tsx",
-  "star": false
+  "star": false,
+  "summary": "Pricing section with four plans, billing toggle and a highlighted Pro plan with purple accents, sticky nav above.",
+  "tone": [
+   "corporate",
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic",
+   "icons"
+  ],
+  "bestFor": [
+   "saas",
+   "ai-agent",
+   "dev-tool"
+  ],
+  "motion": "light",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "price glyph clipped and discount badge overlaps the toggle"
  },
  {
   "slug": "keyframeui--pricing-dock-studio-demo",
@@ -133,7 +449,29 @@
   "block": "pricing-dock-studio-demo",
   "category": "pricing",
   "file": "components/pricing-dock-studio-demo.tsx",
-  "star": false
+  "star": false,
+  "summary": "Warm cream pricing for a design studio retainer: serif headline, three tiers at agency prices, terracotta accent.",
+  "tone": [
+   "warm",
+   "editorial",
+   "luxury"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic",
+   "icons"
+  ],
+  "bestFor": [
+   "agency",
+   "b2b-service",
+   "studio-portfolio"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "discount badge overlaps intro text, price subscript cramped"
  },
  {
   "slug": "keyframeui--pulse-status-demo",
@@ -141,7 +479,28 @@
   "block": "pulse-status-demo",
   "category": "stats",
   "file": "components/pulse-status-demo.tsx",
-  "star": false
+  "star": false,
+  "summary": "Status page hero 'All systems operational' with a dotted world-map backdrop, region list and incidents panel.",
+  "tone": [
+   "technical",
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "data-viz",
+   "typographic"
+  ],
+  "bestFor": [
+   "dev-tool",
+   "saas",
+   "dashboard-app"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "region labels float over the subtitle line"
  },
  {
   "slug": "keyframeui--seam-footer-demo",
@@ -149,7 +508,28 @@
   "block": "seam-footer-demo",
   "category": "footer",
   "file": "components/seam-footer-demo.tsx",
-  "star": true
+  "star": true,
+  "summary": "Signup CTA for an agent testing tool with email field and a black pixel skyline strip along the bottom edge.",
+  "tone": [
+   "minimal",
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic",
+   "illustration"
+  ],
+  "bestFor": [
+   "ai-agent",
+   "dev-tool",
+   "saas"
+  ],
+  "motion": "light",
+  "density": "airy",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "keyframeui--skyline-stats-demo",
@@ -157,7 +537,28 @@
   "block": "skyline-stats-demo",
   "category": "stats",
   "file": "components/skyline-stats-demo.tsx",
-  "star": false
+  "star": false,
+  "summary": "Bar-chart-as-city-skyline stats card with year toggle and a big orange sun; hover a building for the city.",
+  "tone": [
+   "editorial",
+   "playful"
+  ],
+  "theme": "light",
+  "visuals": [
+   "data-viz",
+   "illustration"
+  ],
+  "bestFor": [
+   "analytics",
+   "studio-portfolio",
+   "saas"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "city labels clipped or overlapping at the right"
  },
  {
   "slug": "keyframeui--agent-requests-feature",
@@ -165,7 +566,28 @@
   "block": "agent-requests-feature",
   "category": "features",
   "file": "components/agent-requests-feature.tsx",
-  "star": false
+  "star": false,
+  "summary": "Feature block with a prompt list above side-by-side terminal and dashboard mockups for a coding-agent analytics tool.",
+  "tone": [
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "code",
+   "typographic"
+  ],
+  "bestFor": [
+   "ai-agent",
+   "dev-tool",
+   "analytics"
+  ],
+  "motion": "strong",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "keyframeui--agent-session-hero",
@@ -173,7 +595,29 @@
   "block": "agent-session-hero",
   "category": "hero",
   "file": "components/agent-session-hero.tsx",
-  "star": false
+  "star": false,
+  "summary": "Full landing hero for coding-agent product analytics: nav, headline, CTAs, terminal typing plus dashboard mockup, logo row, ASCII ring backdrop.",
+  "tone": [
+   "technical",
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "code",
+   "typographic"
+  ],
+  "bestFor": [
+   "ai-agent",
+   "dev-tool",
+   "analytics"
+  ],
+  "motion": "strong",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "ASCII art background runs behind the 'Free up to 10,000 events' line"
  },
  {
   "slug": "keyframeui--footnote-feature",
@@ -181,7 +625,29 @@
   "block": "footnote-feature",
   "category": "features",
   "file": "components/footnote-feature.tsx",
-  "star": false
+  "star": false,
+  "summary": "Feature section with cited-source chat mockup beside three short benefit points, soft cream background.",
+  "tone": [
+   "warm",
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "icons",
+   "typographic"
+  ],
+  "bestFor": [
+   "ai-agent",
+   "travel",
+   "consumer-app"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "footnote markers 1 2 3 jammed into the paragraph text"
  },
  {
   "slug": "keyframeui--glyph-field-cta",
@@ -189,7 +655,28 @@
   "block": "glyph-field-cta",
   "category": "cta",
   "file": "components/glyph-field-cta.tsx",
-  "star": false
+  "star": false,
+  "summary": "Dark CTA card with install command, orange button and an ASCII-art shape on the right.",
+  "tone": [
+   "technical",
+   "bold"
+  ],
+  "theme": "dark",
+  "visuals": [
+   "code",
+   "typographic"
+  ],
+  "bestFor": [
+   "dev-tool",
+   "ai-agent",
+   "saas"
+  ],
+  "motion": "light",
+  "density": "airy",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "unclear: near-blank, only a faint command line visible"
  },
  {
   "slug": "keyframeui--golden-hour-cta",
@@ -197,7 +684,28 @@
   "block": "golden-hour-cta",
   "category": "cta",
   "file": "components/golden-hour-cta.tsx",
-  "star": false
+  "star": false,
+  "summary": "Illustrated sunset-landscape CTA with a one-sentence prompt input and 'Plan it' button.",
+  "tone": [
+   "warm",
+   "playful"
+  ],
+  "theme": "dark",
+  "visuals": [
+   "illustration",
+   "typographic"
+  ],
+  "bestFor": [
+   "travel",
+   "consumer-app",
+   "ai-agent"
+  ],
+  "motion": "strong",
+  "density": "airy",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "broken",
+  "mobileNote": "white text on light grey grain background, illegible"
  },
  {
   "slug": "keyframeui--golden-hour-features",
@@ -205,7 +713,27 @@
   "block": "golden-hour-features",
   "category": "features",
   "file": "components/golden-hour-features.tsx",
-  "star": false
+  "star": false,
+  "summary": "Four illustrated time-of-day cards (first light to after dark) in a bento grid, each with an itinerary overlay.",
+  "tone": [
+   "warm",
+   "editorial"
+  ],
+  "theme": "mixed",
+  "visuals": [
+   "illustration",
+   "typographic"
+  ],
+  "bestFor": [
+   "travel",
+   "consumer-app"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "photo cards render as empty grey grain, labels faint"
  },
  {
   "slug": "keyframeui--golden-hour-hero",
@@ -213,7 +741,29 @@
   "block": "golden-hour-hero",
   "category": "hero",
   "file": "components/golden-hour-hero.tsx",
-  "star": false
+  "star": false,
+  "summary": "Travel-planner hero with serif-free sans headline, CTAs, press logos and a large illustrated landscape with a cited-answer chat overlay.",
+  "tone": [
+   "warm",
+   "editorial"
+  ],
+  "theme": "mixed",
+  "visuals": [
+   "illustration",
+   "product-mockup",
+   "typographic"
+  ],
+  "bestFor": [
+   "travel",
+   "consumer-app",
+   "ai-agent"
+  ],
+  "motion": "strong",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "hero image area missing, headline tight under the nav"
  },
  {
   "slug": "keyframeui--margin-note-stats",
@@ -221,7 +771,28 @@
   "block": "margin-note-stats",
   "category": "stats",
   "file": "components/margin-note-stats.tsx",
-  "star": false
+  "star": false,
+  "summary": "Stats section with an interactive fare line chart and annotated callouts, followed by three big numbers.",
+  "tone": [
+   "editorial",
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "data-viz",
+   "typographic"
+  ],
+  "bestFor": [
+   "travel",
+   "analytics",
+   "consumer-app"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "chart area empty and y-axis labels overlap at left"
  },
  {
   "slug": "keyframeui--sentence-form-cta",
@@ -229,7 +800,28 @@
   "block": "sentence-form-cta",
   "category": "cta",
   "file": "components/sentence-form-cta.tsx",
-  "star": false
+  "star": false,
+  "summary": "Contact CTA built as a fill-in-the-blank sentence form with a request-access button and three trust points.",
+  "tone": [
+   "minimal",
+   "playful"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic",
+   "icons"
+  ],
+  "bestFor": [
+   "ai-agent",
+   "b2b-service",
+   "saas"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "keyframeui--dot-rail-feature",
@@ -237,7 +829,27 @@
   "block": "dot-rail-feature",
   "category": "features",
   "file": "components/dot-rail-feature.tsx",
-  "star": false
+  "star": false,
+  "summary": "Release-train timeline with five stations, serif headline and a detail card plus log lines for the selected step.",
+  "tone": [
+   "editorial",
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "data-viz",
+   "typographic"
+  ],
+  "bestFor": [
+   "dev-tool",
+   "saas"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "keyframeui--jot-hero",
@@ -245,7 +857,30 @@
   "block": "jot-hero",
   "category": "hero",
   "file": "components/jot-hero.tsx",
-  "star": false
+  "star": false,
+  "summary": "Sync-engine hero with a checklist app mockup in desktop and phone frames, handwritten annotations and an npm install pill.",
+  "tone": [
+   "warm",
+   "playful",
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "code",
+   "typographic"
+  ],
+  "bestFor": [
+   "dev-tool",
+   "saas",
+   "consumer-app"
+  ],
+  "motion": "strong",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "phone mockup butts into the 'Free up to 1,000 devices' line"
  },
  {
   "slug": "keyframeui--jot-pricing",
@@ -253,7 +888,28 @@
   "block": "jot-pricing",
   "category": "pricing",
   "file": "components/jot-pricing.tsx",
-  "star": true
+  "star": true,
+  "summary": "Pricing with a devices slider, monthly/yearly toggle, three tiers (Pro highlighted in green) and handwritten notes.",
+  "tone": [
+   "warm",
+   "playful"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic",
+   "icons"
+  ],
+  "bestFor": [
+   "dev-tool",
+   "saas",
+   "b2b-service"
+  ],
+  "motion": "light",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "keyframeui--launch-dock-logos",
@@ -261,7 +917,28 @@
   "block": "launch-dock-logos",
   "category": "nav-logos",
   "file": "components/launch-dock-logos.tsx",
-  "star": false
+  "star": false,
+  "summary": "Logo picker where clicking a customer icon swaps a case-study stat card (6 sec) above it.",
+  "tone": [
+   "minimal",
+   "corporate"
+  ],
+  "theme": "light",
+  "visuals": [
+   "icons",
+   "typographic"
+  ],
+  "bestFor": [
+   "saas",
+   "b2b-service",
+   "dev-tool"
+  ],
+  "motion": "light",
+  "density": "airy",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "preview card is empty and logo strip is cut off at the right edge"
  },
  {
   "slug": "keyframeui--launch-dock-testimonials",
@@ -269,7 +946,29 @@
   "block": "launch-dock-testimonials",
   "category": "testimonials",
   "file": "components/launch-dock-testimonials.tsx",
-  "star": false
+  "star": false,
+  "summary": "Customer section with centred headline, a docs-app mockup, a dock of app icons and a pull-quote from a CTO.",
+  "tone": [
+   "warm",
+   "minimal"
+  ],
+  "theme": "mixed",
+  "visuals": [
+   "product-mockup",
+   "icons",
+   "typographic"
+  ],
+  "bestFor": [
+   "saas",
+   "dev-tool",
+   "b2b-service"
+  ],
+  "motion": "light",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "image/frame area is blank where content should be"
  },
  {
   "slug": "keyframeui--skyline-cta",
@@ -277,7 +976,27 @@
   "block": "skyline-cta",
   "category": "cta",
   "file": "components/skyline-cta.tsx",
-  "star": false
+  "star": false,
+  "summary": "Dark navy CTA 'The next train leaves Tuesday' with a pixel city skyline and orange sun at the bottom.",
+  "tone": [
+   "editorial",
+   "bold"
+  ],
+  "theme": "dark",
+  "visuals": [
+   "illustration",
+   "typographic"
+  ],
+  "bestFor": [
+   "dev-tool",
+   "saas"
+  ],
+  "motion": "light",
+  "density": "airy",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "keyframeui--skyline-hero",
@@ -285,7 +1004,27 @@
   "block": "skyline-hero",
   "category": "hero",
   "file": "components/skyline-hero.tsx",
-  "star": false
+  "star": false,
+  "summary": "Hero for a release tool with serif headline and blue italic accent, nav, two CTAs and a black-and-white pixel skyline with orange sun.",
+  "tone": [
+   "editorial",
+   "bold"
+  ],
+  "theme": "light",
+  "visuals": [
+   "illustration",
+   "typographic"
+  ],
+  "bestFor": [
+   "dev-tool",
+   "saas"
+  ],
+  "motion": "strong",
+  "density": "balanced",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "keyframeui--skyline-stats",
@@ -293,7 +1032,29 @@
   "block": "skyline-stats",
   "category": "stats",
   "file": "components/skyline-stats.tsx",
-  "star": false
+  "star": false,
+  "summary": "Stats section pairing a few big counters with a skyline bar chart of team releases, with hover labels.",
+  "tone": [
+   "editorial",
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "data-viz",
+   "illustration",
+   "typographic"
+  ],
+  "bestFor": [
+   "dev-tool",
+   "analytics",
+   "saas"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "keyframeui--throughline-feature",
@@ -301,7 +1062,29 @@
   "block": "throughline-feature",
   "category": "features",
   "file": "components/throughline-feature.tsx",
-  "star": false
+  "star": false,
+  "summary": "Feature block for product-photo automation: headline, three stats and a central photo card linked to floating app icons.",
+  "tone": [
+   "playful",
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "icons",
+   "photo"
+  ],
+  "bestFor": [
+   "ecommerce",
+   "ai-agent",
+   "saas"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": true,
+  "mobile": "minor",
+  "mobileNote": "image offset and clipped at right edge, stat labels cramped"
  },
  {
   "slug": "keyframeui--throughline-hero",
@@ -309,7 +1092,28 @@
   "block": "throughline-hero",
   "category": "hero",
   "file": "components/throughline-hero.tsx",
-  "star": false
+  "star": false,
+  "summary": "Hero with giant cycling words (Jewelry, Sneakers, Skincare) in purple, floating app tiles joined by lines, nav and CTA.",
+  "tone": [
+   "bold",
+   "playful"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic",
+   "icons"
+  ],
+  "bestFor": [
+   "ecommerce",
+   "ai-agent",
+   "saas"
+  ],
+  "motion": "strong",
+  "density": "balanced",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "lower half blank, likely animation or image not loaded (unclear)"
  },
  {
   "slug": "keyframeui--black-box-cta",
@@ -317,7 +1121,29 @@
   "block": "black-box-cta",
   "category": "cta",
   "file": "components/black-box-cta.tsx",
-  "star": false
+  "star": false,
+  "summary": "Dark hero with a glowing 3D translucent cube illustration beside the headline, two CTAs and fine-print trust line.",
+  "tone": [
+   "bold",
+   "technical",
+   "luxury"
+  ],
+  "theme": "dark",
+  "visuals": [
+   "illustration",
+   "typographic"
+  ],
+  "bestFor": [
+   "fintech",
+   "ai-agent",
+   "saas"
+  ],
+  "motion": "strong",
+  "density": "airy",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "unclear: near-black section, headline almost invisible, probably mid-animation"
  },
  {
   "slug": "keyframeui--black-box-feature",
@@ -325,7 +1151,28 @@
   "block": "black-box-feature",
   "category": "features",
   "file": "components/black-box-feature.tsx",
-  "star": false
+  "star": false,
+  "summary": "Three-step process feature with a dark cube illustration on the left and numbered steps with progress bar on the right.",
+  "tone": [
+   "technical",
+   "minimal"
+  ],
+  "theme": "mixed",
+  "visuals": [
+   "illustration",
+   "typographic"
+  ],
+  "bestFor": [
+   "fintech",
+   "saas",
+   "b2b-service"
+  ],
+  "motion": "strong",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "glow and cursor icon sit over body text"
  },
  {
   "slug": "keyframeui--black-box-hero",
@@ -333,7 +1180,29 @@
   "block": "black-box-hero",
   "category": "hero",
   "file": "components/black-box-hero.tsx",
-  "star": false
+  "star": false,
+  "summary": "Landing hero for an accounting tool: nav, headline, CTAs, 3D cube with chat bubble, and a four-stat row beneath.",
+  "tone": [
+   "technical",
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "illustration",
+   "product-mockup",
+   "typographic"
+  ],
+  "bestFor": [
+   "fintech",
+   "ai-agent",
+   "saas"
+  ],
+  "motion": "strong",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "broken",
+  "mobileNote": "giant odometer digits overlap headline, CTAs and stats, text illegible"
  },
  {
   "slug": "keyframeui--echo-reel-footer",
@@ -341,7 +1210,27 @@
   "block": "echo-reel-footer",
   "category": "footer",
   "file": "components/echo-reel-footer.tsx",
-  "star": true
+  "star": true,
+  "summary": "Dark footer with newsletter field, link columns, status dot and a huge rotating wordmark cut off at the bottom.",
+  "tone": [
+   "bold",
+   "minimal"
+  ],
+  "theme": "dark",
+  "visuals": [
+   "typographic"
+  ],
+  "bestFor": [
+   "saas",
+   "ecommerce",
+   "consumer-app"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "unclear: all dark, content invisible, likely animation"
  },
  {
   "slug": "keyframeui--echo-reel-pricing",
@@ -349,7 +1238,28 @@
   "block": "echo-reel-pricing",
   "category": "pricing",
   "file": "components/echo-reel-pricing.tsx",
-  "star": false
+  "star": false,
+  "summary": "Pricing where a stacked wordmark reel (Starter, Studio, Brand) picks the plan and a single detail card shows price and features.",
+  "tone": [
+   "bold",
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic",
+   "icons"
+  ],
+  "bestFor": [
+   "saas",
+   "ecommerce",
+   "consumer-app"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "keyframeui--plan-fit-cta",
@@ -357,7 +1267,29 @@
   "block": "plan-fit-cta",
   "category": "cta",
   "file": "components/plan-fit-cta.tsx",
-  "star": false
+  "star": false,
+  "summary": "Dark CTA with a minutes slider and live plan cards on the right for a video-dubbing product, orange accent.",
+  "tone": [
+   "bold",
+   "corporate"
+  ],
+  "theme": "dark",
+  "visuals": [
+   "product-mockup",
+   "typographic",
+   "icons"
+  ],
+  "bestFor": [
+   "saas",
+   "ai-agent",
+   "consumer-app"
+  ],
+  "motion": "light",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "unclear: nearly blank with a lone bar"
  },
  {
   "slug": "keyframeui--plan-fit-pricing",
@@ -365,7 +1297,28 @@
   "block": "plan-fit-pricing",
   "category": "pricing",
   "file": "components/plan-fit-pricing.tsx",
-  "star": true
+  "star": true,
+  "summary": "Full pricing section with slider, billing toggle, four plan cards, orange accent, perks list and a dark enterprise box.",
+  "tone": [
+   "corporate",
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic",
+   "icons"
+  ],
+  "bestFor": [
+   "saas",
+   "ai-agent",
+   "b2b-service"
+  ],
+  "motion": "light",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "broken",
+  "mobileNote": "text and cards clipped at right edge, plan name overlaps another label"
  },
  {
   "slug": "keyframeui--slide-puzzle-cta",
@@ -373,7 +1326,28 @@
   "block": "slide-puzzle-cta",
   "category": "cta",
   "file": "components/slide-puzzle-cta.tsx",
-  "star": false
+  "star": false,
+  "summary": "Dark rounded CTA surrounded by a grid of colourful app icons that light up, with email field and orange button.",
+  "tone": [
+   "playful",
+   "bold"
+  ],
+  "theme": "dark",
+  "visuals": [
+   "icons",
+   "typographic"
+  ],
+  "bestFor": [
+   "consumer-app",
+   "saas",
+   "marketplace"
+  ],
+  "motion": "strong",
+  "density": "airy",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "unclear: entirely blank"
  },
  {
   "slug": "keyframeui--standings-feature",
@@ -381,7 +1355,29 @@
   "block": "standings-feature",
   "category": "features",
   "file": "components/standings-feature.tsx",
-  "star": false
+  "star": false,
+  "summary": "Keyword-ranking feature: headline, CTAs and a table beside a ranked-app list panel.",
+  "tone": [
+   "corporate",
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "data-viz",
+   "product-mockup",
+   "icons"
+  ],
+  "bestFor": [
+   "analytics",
+   "consumer-app",
+   "saas"
+  ],
+  "motion": "light",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "table header columns stacked and misaligned with the values"
  },
  {
   "slug": "keyframeui--standings-hero",
@@ -389,7 +1385,29 @@
   "block": "standings-hero",
   "category": "hero",
   "file": "components/standings-hero.tsx",
-  "star": false
+  "star": false,
+  "summary": "App-store ranking hero with headline, link input, avatars and a leaderboard mockup with a week scrubber.",
+  "tone": [
+   "corporate",
+   "bold"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "data-viz",
+   "icons"
+  ],
+  "bestFor": [
+   "analytics",
+   "consumer-app",
+   "saas"
+  ],
+  "motion": "strong",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "large app icon breaks the headline line, input text clipped"
  },
  {
   "slug": "keyframeui--checkpoint-feature",
@@ -397,7 +1415,28 @@
   "block": "checkpoint-feature",
   "category": "features",
   "file": "components/checkpoint-feature.tsx",
-  "star": false
+  "star": false,
+  "summary": "Approval-policy feature: bullet checklist on the left, a payout policy panel with checkable rules on the right.",
+  "tone": [
+   "corporate",
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "icons"
+  ],
+  "bestFor": [
+   "fintech",
+   "saas",
+   "b2b-service"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "keyframeui--nautilus-hero",
@@ -405,7 +1444,28 @@
   "block": "nautilus-hero",
   "category": "hero",
   "file": "components/nautilus-hero.tsx",
-  "star": false
+  "star": false,
+  "summary": "Architecture studio hero with orange CTA and a fan of overlapping photo cards arcing right; nav and now-showing line.",
+  "tone": [
+   "editorial",
+   "warm",
+   "luxury"
+  ],
+  "theme": "light",
+  "visuals": [
+   "photo",
+   "typographic"
+  ],
+  "bestFor": [
+   "studio-portfolio",
+   "agency"
+  ],
+  "motion": "strong",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": true,
+  "mobile": "minor",
+  "mobileNote": "hero is short text only, large blank area below (media missing?)"
  },
  {
   "slug": "keyframeui--relief-feature",
@@ -413,7 +1473,28 @@
   "block": "relief-feature",
   "category": "features",
   "file": "components/relief-feature.tsx",
-  "star": false
+  "star": false,
+  "summary": "Support-ticket feature: headline, channel tabs with ticket counts and top-topic list beside a wall of tagged label chips.",
+  "tone": [
+   "technical",
+   "playful"
+  ],
+  "theme": "light",
+  "visuals": [
+   "data-viz",
+   "typographic"
+  ],
+  "bestFor": [
+   "saas",
+   "analytics",
+   "b2b-service"
+  ],
+  "motion": "light",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "one channel tile renders empty"
  },
  {
   "slug": "keyframeui--relief-hero",
@@ -421,7 +1502,28 @@
   "block": "relief-hero",
   "category": "hero",
   "file": "components/relief-hero.tsx",
-  "star": false
+  "star": false,
+  "summary": "Support-tool hero with nav, big two-tone headline, CTAs and a 'rising now' alert chip over a cloud of coloured ticket tags.",
+  "tone": [
+   "bold",
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic",
+   "icons"
+  ],
+  "bestFor": [
+   "saas",
+   "ai-agent",
+   "analytics"
+  ],
+  "motion": "strong",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "background word cloud competes with headline, tags clipped at edges"
  },
  {
   "slug": "keyframeui--reroute-features",
@@ -429,7 +1531,31 @@
   "block": "reroute-features",
   "category": "features",
   "file": "components/reroute-features.tsx",
-  "star": false
+  "star": false,
+  "summary": "Bento-style platform features grid for a payments router: code snippet, animated routing diagram, region chips, stat card and an audit-log rules card, in light cards with orange glow.",
+  "tone": [
+   "technical",
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "code",
+   "data-viz",
+   "icons"
+  ],
+  "bestFor": [
+   "fintech",
+   "dev-tool",
+   "saas",
+   "b2b-service"
+  ],
+  "motion": "light",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "floating 'Northpay' label overlaps the card heading"
  },
  {
   "slug": "keyframeui--reroute-hero",
@@ -437,7 +1563,30 @@
   "block": "reroute-hero",
   "category": "hero",
   "file": "components/reroute-hero.tsx",
-  "star": false
+  "star": false,
+  "summary": "Split hero with big headline, CTA pair and three stats on the left and a live-route diagram card (node graph with failover log) on the right; orange accent on white.",
+  "tone": [
+   "technical",
+   "bold"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "typographic",
+   "data-viz"
+  ],
+  "bestFor": [
+   "fintech",
+   "dev-tool",
+   "saas",
+   "ai-agent"
+  ],
+  "motion": "strong",
+  "density": "balanced",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "overlapping text lines inside the live route card"
  },
  {
   "slug": "keyframeui--swarm-hero",
@@ -445,7 +1594,30 @@
   "block": "swarm-hero",
   "category": "hero",
   "file": "components/swarm-hero.tsx",
-  "star": false
+  "star": false,
+  "summary": "Hero with large headline, CTA and three mono stats beside a framed canvas of animated dot-cluster discs in pink and orange, evoking a GPU network.",
+  "tone": [
+   "technical",
+   "editorial"
+  ],
+  "theme": "light",
+  "visuals": [
+   "data-viz",
+   "typographic",
+   "product-mockup"
+  ],
+  "bestFor": [
+   "ai-agent",
+   "dev-tool",
+   "saas",
+   "analytics"
+  ],
+  "motion": "strong",
+  "density": "balanced",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "keyframeui--tally-stats",
@@ -453,7 +1625,29 @@
   "block": "tally-stats",
   "category": "stats",
   "file": "components/tally-stats.tsx",
-  "star": false
+  "star": false,
+  "summary": "Network/outage section with headline, a scenario toggle, a dot-cluster chart per region with counts and a three-stat strip below.",
+  "tone": [
+   "technical",
+   "editorial"
+  ],
+  "theme": "light",
+  "visuals": [
+   "data-viz",
+   "typographic"
+  ],
+  "bestFor": [
+   "dev-tool",
+   "ai-agent",
+   "analytics",
+   "saas"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "region labels collide (EU-CENTRAL / AP-NORTHEAST)"
  },
  {
   "slug": "panelo--activity-heatmap",
@@ -461,7 +1655,27 @@
   "block": "activity-heatmap",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/charts/activity-heatmap.tsx",
-  "star": false
+  "star": false,
+  "summary": "Weekly time-by-day heatmap grid in pink shades with a day/week/month/year switcher; later columns greyed as future.",
+  "tone": [
+   "minimal",
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "data-viz"
+  ],
+  "bestFor": [
+   "dashboard-app",
+   "analytics",
+   "saas"
+  ],
+  "motion": "light",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "panelo--balance-chart",
@@ -469,7 +1683,27 @@
   "block": "balance-chart",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/charts/balance-chart.tsx",
-  "star": false
+  "star": false,
+  "summary": "Stacked monthly bar chart card with balance totals header (merchandise, recurrings, savings), hover tooltip and chart-type toggle; grey bars with one highlighted.",
+  "tone": [
+   "minimal",
+   "corporate"
+  ],
+  "theme": "light",
+  "visuals": [
+   "data-viz"
+  ],
+  "bestFor": [
+   "fintech",
+   "dashboard-app",
+   "analytics"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "panelo--revenue-chart",
@@ -477,7 +1711,27 @@
   "block": "revenue-chart",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/charts/revenue-chart.tsx",
-  "star": false
+  "star": false,
+  "summary": "Two-series line/area chart with dashed comparison line and date axis. Thumbnail shows only the bottom of the chart, header is cropped.",
+  "tone": [
+   "minimal",
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "data-viz"
+  ],
+  "bestFor": [
+   "dashboard-app",
+   "analytics",
+   "fintech"
+  ],
+  "motion": "none",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "chart cut off on left (y-axis/start missing), line chart mostly empty"
  },
  {
   "slug": "panelo--trends-chart",
@@ -485,7 +1739,27 @@
   "block": "trends-chart",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/charts/trends-chart.tsx",
-  "star": false
+  "star": false,
+  "summary": "Compact multi-line percent-change chart (traffic, ROI, conversions) with legend values and range selector, monochrome greys.",
+  "tone": [
+   "minimal",
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "data-viz"
+  ],
+  "bestFor": [
+   "analytics",
+   "dashboard-app",
+   "saas"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "panelo--contribution-chart",
@@ -493,7 +1767,28 @@
   "block": "contribution-chart",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/charts/contribution-chart.tsx",
-  "star": false
+  "star": false,
+  "summary": "GitHub-style contribution calendar in green with big stat numbers (total, busiest day, streaks) and a calendar/3D toggle.",
+  "tone": [
+   "technical",
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "data-viz",
+   "typographic"
+  ],
+  "bestFor": [
+   "dev-tool",
+   "dashboard-app",
+   "analytics"
+  ],
+  "motion": "none",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "content flush to left edge, heatmap tiny"
  },
  {
   "slug": "panelo--pie-chart",
@@ -501,7 +1796,25 @@
   "block": "pie-chart",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/charts/pie-chart.tsx",
-  "star": false
+  "star": false,
+  "summary": "Small monochrome pie chart with exploded slices and a legend of traffic sources with values.",
+  "tone": [
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "data-viz"
+  ],
+  "bestFor": [
+   "analytics",
+   "dashboard-app"
+  ],
+  "motion": "light",
+  "density": "airy",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "shadcn-space--feature-01",
@@ -509,7 +1822,29 @@
   "block": "feature-01",
   "category": "features",
   "file": "components/shadcn-space/blocks/feature-01/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Features section: pill label, heading, large testimonial card over a landscape photo beside four small icon feature cards in grey.",
+  "tone": [
+   "minimal",
+   "warm"
+  ],
+  "theme": "light",
+  "visuals": [
+   "photo",
+   "icons",
+   "typographic"
+  ],
+  "bestFor": [
+   "saas",
+   "agency",
+   "b2b-service"
+  ],
+  "motion": "none",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": true,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "shadcn-space--feature-02",
@@ -517,7 +1852,28 @@
   "block": "feature-02",
   "category": "features",
   "file": "components/shadcn-space/blocks/feature-02/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Centered heading and three outlined icon feature cards in a row, with a small announcement line and CTA button below.",
+  "tone": [
+   "minimal",
+   "corporate"
+  ],
+  "theme": "light",
+  "visuals": [
+   "icons",
+   "typographic"
+  ],
+  "bestFor": [
+   "saas",
+   "b2b-service",
+   "agency"
+  ],
+  "motion": "none",
+  "density": "airy",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "shadcn-space--hero-01",
@@ -525,7 +1881,28 @@
   "block": "hero-01",
   "category": "hero",
   "file": "components/shadcn-space/blocks/hero-01/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Agency hero: serif-italic accent in a big headline, nav pill, CTA with avatar stack and star rating, and a logo strip beneath.",
+  "tone": [
+   "editorial",
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic",
+   "photo"
+  ],
+  "bestFor": [
+   "agency",
+   "studio-portfolio",
+   "b2b-service"
+  ],
+  "motion": "none",
+  "density": "airy",
+  "copyHeavy": true,
+  "needsImages": true,
+  "mobile": "minor",
+  "mobileNote": "logo circle overlaps wordmark, headline tight to nav"
  },
  {
   "slug": "shadcn-space--hero-02",
@@ -533,7 +1910,28 @@
   "block": "hero-02",
   "category": "hero",
   "file": "components/shadcn-space/blocks/hero-02/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Full-bleed property hero with a photo of a futuristic house, \"Space Residence\" title, tour CTA and a floating stats bar (bedrooms, bathrooms, parking, price).",
+  "tone": [
+   "luxury",
+   "bold"
+  ],
+  "theme": "mixed",
+  "visuals": [
+   "photo",
+   "typographic"
+  ],
+  "bestFor": [
+   "travel",
+   "marketplace",
+   "event"
+  ],
+  "motion": "none",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": true,
+  "mobile": "minor",
+  "mobileNote": "logo circle overlaps wordmark"
  },
  {
   "slug": "shadcn-space--hero-03",
@@ -541,7 +1939,28 @@
   "block": "hero-03",
   "category": "hero",
   "file": "components/shadcn-space/blocks/hero-03/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Dark full-bleed hero with a portrait photo of an astronaut-styled figure, small teal accent, and a huge uppercase brand wordmark across the bottom.",
+  "tone": [
+   "bold",
+   "editorial"
+  ],
+  "theme": "dark",
+  "visuals": [
+   "photo",
+   "typographic"
+  ],
+  "bestFor": [
+   "agency",
+   "studio-portfolio",
+   "event"
+  ],
+  "motion": "none",
+  "density": "airy",
+  "copyHeavy": false,
+  "needsImages": true,
+  "mobile": "minor",
+  "mobileNote": "logo circle overlaps wordmark, CTA pill shows no label"
  },
  {
   "slug": "shadcn-space--hero-33",
@@ -549,7 +1968,29 @@
   "block": "hero-33",
   "category": "hero",
   "file": "components/shadcn-space/blocks/hero-33/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Dark hero over a vignetted photo of a heritage house, headline bottom left with two CTAs, short paragraph on the right, nav with contact button.",
+  "tone": [
+   "luxury",
+   "editorial"
+  ],
+  "theme": "dark",
+  "visuals": [
+   "photo",
+   "typographic"
+  ],
+  "bestFor": [
+   "travel",
+   "marketplace",
+   "agency",
+   "event"
+  ],
+  "motion": "none",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": true,
+  "mobile": "minor",
+  "mobileNote": "logo circle overlaps wordmark"
  },
  {
   "slug": "shadcn-space--pricing-01",
@@ -557,7 +1998,28 @@
   "block": "pricing-01",
   "category": "pricing",
   "file": "components/shadcn-space/blocks/pricing-01/pricing.tsx",
-  "star": true
+  "star": true,
+  "summary": "Two-plan pricing with tinted cards (blue and mint), large price, feature checklists and a CTA pill each; heading with section label.",
+  "tone": [
+   "minimal",
+   "playful"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic",
+   "icons"
+  ],
+  "bestFor": [
+   "agency",
+   "b2b-service",
+   "saas"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "shadcn-space--pricing-02",
@@ -565,7 +2027,29 @@
   "block": "pricing-02",
   "category": "pricing",
   "file": "components/shadcn-space/blocks/pricing-02/pricing.tsx",
-  "star": false
+  "star": false,
+  "summary": "Three-tier pricing grid with a highlighted middle plan (gradient border, Recommend badge, dark CTA) and feature lists with checkmarks.",
+  "tone": [
+   "minimal",
+   "corporate"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic",
+   "icons"
+  ],
+  "bestFor": [
+   "saas",
+   "dev-tool",
+   "agency",
+   "b2b-service"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "shadcn-space--testimonial-01",
@@ -573,7 +2057,28 @@
   "block": "testimonial-01",
   "category": "testimonials",
   "file": "components/shadcn-space/blocks/testimonial-01/testimonial.tsx",
-  "star": false
+  "star": false,
+  "summary": "Bento testimonial grid: a photo card with quote, a blue 91% stat card, a dark card with product photo and a grey quote card.",
+  "tone": [
+   "bold",
+   "playful"
+  ],
+  "theme": "mixed",
+  "visuals": [
+   "photo",
+   "typographic"
+  ],
+  "bestFor": [
+   "agency",
+   "saas",
+   "b2b-service"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": true,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "shadcn-space--testimonial-02",
@@ -581,7 +2086,28 @@
   "block": "testimonial-02",
   "category": "testimonials",
   "file": "components/shadcn-space/blocks/testimonial-02/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Single big quote with attribution beside a portrait photo with carousel arrows, and a logo row of customers below.",
+  "tone": [
+   "minimal",
+   "editorial"
+  ],
+  "theme": "light",
+  "visuals": [
+   "photo",
+   "typographic"
+  ],
+  "bestFor": [
+   "saas",
+   "agency",
+   "b2b-service"
+  ],
+  "motion": "none",
+  "density": "airy",
+  "copyHeavy": true,
+  "needsImages": true,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "shadcn-space--cta-01",
@@ -589,7 +2115,28 @@
   "block": "cta-01",
   "category": "cta",
   "file": "components/shadcn-space/blocks/cta-01/cta.tsx",
-  "star": false
+  "star": false,
+  "summary": "Soft pastel gradient banner card with centered headline, short line and a dark pill CTA with arrow.",
+  "tone": [
+   "minimal",
+   "warm"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic"
+  ],
+  "bestFor": [
+   "agency",
+   "saas",
+   "b2b-service",
+   "consumer-app"
+  ],
+  "motion": "light",
+  "density": "airy",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "shadcn-space--cta-02",
@@ -597,7 +2144,29 @@
   "block": "cta-02",
   "category": "cta",
   "file": "components/shadcn-space/blocks/cta-02/cta.tsx",
-  "star": false
+  "star": false,
+  "summary": "Rounded photo banner with overlaid headline and CTA, and a teal scrolling ticker strip of offers along the bottom.",
+  "tone": [
+   "luxury",
+   "bold"
+  ],
+  "theme": "mixed",
+  "visuals": [
+   "photo",
+   "typographic"
+  ],
+  "bestFor": [
+   "marketplace",
+   "travel",
+   "ecommerce",
+   "agency"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": true,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "shadcn-space--faq-01",
@@ -605,7 +2174,29 @@
   "block": "faq-01",
   "category": "other",
   "file": "components/shadcn-space/blocks/faq-01/faq.tsx",
-  "star": false
+  "star": false,
+  "summary": "Centered FAQ with section label, large heading and five bordered accordion rows with plus icons.",
+  "tone": [
+   "minimal",
+   "corporate"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic",
+   "icons"
+  ],
+  "bestFor": [
+   "saas",
+   "agency",
+   "b2b-service",
+   "ecommerce"
+  ],
+  "motion": "light",
+  "density": "airy",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "plus icon touches question text on long titles"
  },
  {
   "slug": "shadcn-space--feature-24",
@@ -613,7 +2204,29 @@
   "block": "feature-24",
   "category": "features",
   "file": "components/shadcn-space/blocks/feature-24/feature.tsx",
-  "star": false
+  "star": false,
+  "summary": "AI chatbot capabilities: two alternating rows, each a text column with check bullets and a muted photo panel showing role chips or a prompt box mockup.",
+  "tone": [
+   "minimal",
+   "corporate"
+  ],
+  "theme": "light",
+  "visuals": [
+   "photo",
+   "product-mockup",
+   "icons"
+  ],
+  "bestFor": [
+   "ai-agent",
+   "saas",
+   "b2b-service"
+  ],
+  "motion": "light",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": true,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "shadcn-space--feature-28",
@@ -621,7 +2234,28 @@
   "block": "feature-28",
   "category": "features",
   "file": "components/shadcn-space/blocks/feature-28/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Bento feature grid of small icon cards with titles and blurbs, one dark highlighted card with a texture image, mixed card widths.",
+  "tone": [
+   "minimal",
+   "corporate"
+  ],
+  "theme": "light",
+  "visuals": [
+   "icons",
+   "typographic"
+  ],
+  "bestFor": [
+   "saas",
+   "agency",
+   "b2b-service"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "shadcn-space--footer-01",
@@ -629,7 +2263,28 @@
   "block": "footer-01",
   "category": "footer",
   "file": "components/shadcn-space/blocks/footer-01/footer.tsx",
-  "star": false
+  "star": false,
+  "summary": "Light footer: logo and tagline with social icons, three link columns (sitemap, other pages, contact details) and a copyright line.",
+  "tone": [
+   "minimal",
+   "corporate"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic",
+   "icons"
+  ],
+  "bestFor": [
+   "agency",
+   "b2b-service",
+   "saas"
+  ],
+  "motion": "none",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "logo circle overlaps 'sh' of wordmark"
  },
  {
   "slug": "shadcn-space--footer-02",
@@ -637,7 +2292,28 @@
   "block": "footer-02",
   "category": "footer",
   "file": "components/shadcn-space/blocks/footer-02/footer.tsx",
-  "star": false
+  "star": false,
+  "summary": "Dark footer with newsletter signup row, big CTA headline with button, two link columns and a copyright line.",
+  "tone": [
+   "bold",
+   "corporate"
+  ],
+  "theme": "dark",
+  "visuals": [
+   "typographic"
+  ],
+  "bestFor": [
+   "agency",
+   "marketplace",
+   "b2b-service",
+   "saas"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "shadcn-space--statistics-01",
@@ -645,7 +2321,29 @@
   "block": "statistics-01",
   "category": "stats",
   "file": "components/shadcn-space/blocks/statistics-01/statistics.tsx",
-  "star": false
+  "star": false,
+  "summary": "Row of dashboard stat cards: an analytics overview card with an illustration, plus weekly sales and purchase orders cards with report buttons.",
+  "tone": [
+   "corporate",
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "illustration",
+   "icons",
+   "typographic"
+  ],
+  "bestFor": [
+   "dashboard-app",
+   "saas",
+   "analytics"
+  ],
+  "motion": "none",
+  "density": "balanced",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "shadcn-space--statistics-02",
@@ -653,7 +2351,28 @@
   "block": "statistics-02",
   "category": "stats",
   "file": "components/shadcn-space/blocks/statistics-02/statistics.tsx",
-  "star": false
+  "star": false,
+  "summary": "Vertical list of four KPI rows (orders, sales, profit, expense) with values, change badges and circular icon buttons inside a bordered panel.",
+  "tone": [
+   "minimal",
+   "corporate"
+  ],
+  "theme": "light",
+  "visuals": [
+   "icons",
+   "typographic"
+  ],
+  "bestFor": [
+   "dashboard-app",
+   "analytics",
+   "ecommerce"
+  ],
+  "motion": "none",
+  "density": "balanced",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "shadcn-space--bento-grid-01",
@@ -661,7 +2380,29 @@
   "block": "bento-grid-01",
   "category": "features",
   "file": "components/shadcn-space/blocks/bento-grid-01/bentogrid.tsx",
-  "star": false
+  "star": false,
+  "summary": "Bento grid of five feature cards with small mockups: toggled list, floating icon cluster, app windows, a code editor and a colour wheel.",
+  "tone": [
+   "minimal",
+   "playful"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "icons",
+   "code"
+  ],
+  "bestFor": [
+   "saas",
+   "dev-tool",
+   "agency"
+  ],
+  "motion": "none",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "shadcn-space--bento-grid-03",
@@ -669,7 +2410,28 @@
   "block": "bento-grid-03",
   "category": "features",
   "file": "components/shadcn-space/blocks/bento-grid-03/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Bordered four-feature grid framing a dark centre panel with role chips; headline and intro above. Thumbnail is gridline-heavy and slightly cropped.",
+  "tone": [
+   "technical",
+   "minimal"
+  ],
+  "theme": "mixed",
+  "visuals": [
+   "icons",
+   "typographic"
+  ],
+  "bestFor": [
+   "ai-agent",
+   "saas",
+   "dev-tool"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "shadcn-space--empty-state-01",
@@ -677,7 +2439,26 @@
   "block": "empty-state-01",
   "category": "stats",
   "file": "components/shadcn-space/blocks/empty-state-01/empty-state.tsx",
-  "star": false
+  "star": false,
+  "summary": "Small centered \"No Projects yet\" card with folder icon and a dark Create project button.",
+  "tone": [
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "icons"
+  ],
+  "bestFor": [
+   "dashboard-app",
+   "saas",
+   "consumer-app"
+  ],
+  "motion": "light",
+  "density": "airy",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "shadcn-space--empty-state-02",
@@ -685,7 +2466,27 @@
   "block": "empty-state-02",
   "category": "stats",
   "file": "components/shadcn-space/blocks/empty-state-02/empty-state.tsx",
-  "star": false
+  "star": false,
+  "summary": "Centered line-art invite illustration with \"Bring your team on board\" copy and two buttons (Invite member, Copy invite link).",
+  "tone": [
+   "minimal",
+   "warm"
+  ],
+  "theme": "light",
+  "visuals": [
+   "illustration"
+  ],
+  "bestFor": [
+   "dashboard-app",
+   "saas",
+   "consumer-app"
+  ],
+  "motion": "light",
+  "density": "airy",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "shadcn-space--empty-state-06",
@@ -693,7 +2494,27 @@
   "block": "empty-state-06",
   "category": "stats",
   "file": "components/shadcn-space/blocks/empty-state-06/empty-state.tsx",
-  "star": false
+  "star": false,
+  "summary": "Dashed-border empty card with a chart icon, \"No chart data available\" and a Connect data source button.",
+  "tone": [
+   "minimal",
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "icons"
+  ],
+  "bestFor": [
+   "dashboard-app",
+   "analytics",
+   "saas"
+  ],
+  "motion": "light",
+  "density": "airy",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "shadcn-space--footer-12",
@@ -701,7 +2522,27 @@
   "block": "footer-12",
   "category": "footer",
   "file": "components/shadcn-space/blocks/footer-12/footer.tsx",
-  "star": false
+  "star": false,
+  "summary": "Compact health-brand footer: logo with tagline, three link columns and a not-for-emergencies note on the right.",
+  "tone": [
+   "minimal",
+   "corporate"
+  ],
+  "theme": "light",
+  "visuals": [
+   "typographic"
+  ],
+  "bestFor": [
+   "saas",
+   "consumer-app",
+   "b2b-service"
+  ],
+  "motion": "light",
+  "density": "airy",
+  "copyHeavy": false,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "panelo--calendars-4",
@@ -709,7 +2550,28 @@
   "block": "calendars-4",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/calendars/two/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Appointments scheduler dashboard: header with filters, four KPI tiles and a week grid of colour-coded bookings; second view shows one column per staff member. Thumbnail is tall and cut off.",
+  "tone": [
+   "corporate",
+   "playful"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "data-viz"
+  ],
+  "bestFor": [
+   "dashboard-app",
+   "b2b-service",
+   "saas"
+  ],
+  "motion": "none",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "week grid clipped at right, needs horizontal scroll"
  },
  {
   "slug": "panelo--sidebars-3",
@@ -717,7 +2579,28 @@
   "block": "sidebars-3",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/sidebars/one/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Three states of a two-level app sidebar: icon rail plus resources panel, collapsed rail, and a customised workspace panel with teams and projects.",
+  "tone": [
+   "minimal",
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "icons"
+  ],
+  "bestFor": [
+   "dashboard-app",
+   "saas",
+   "ai-agent"
+  ],
+  "motion": "light",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "side-by-side showcase, second panel clipped at right"
  },
  {
   "slug": "panelo--settings-1",
@@ -725,7 +2608,27 @@
   "block": "settings-1",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/settings/one/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Appearance settings page: logo upload, brand colour swatches with custom hex, theme picker cards, a toggle, sidebar dropdown, table view picker and Save/Cancel.",
+  "tone": [
+   "minimal",
+   "corporate"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "icons"
+  ],
+  "bestFor": [
+   "dashboard-app",
+   "saas"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "panelo--sidebars-4",
@@ -733,7 +2636,28 @@
   "block": "sidebars-4",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/sidebars/two/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Three variants of a workspace-switcher sidebar with nav, search state, spaces tree and an AI upgrade card with gradient button.",
+  "tone": [
+   "minimal",
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "icons"
+  ],
+  "bestFor": [
+   "dashboard-app",
+   "saas",
+   "ai-agent"
+  ],
+  "motion": "none",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "side-by-side showcase, second panel clipped at right"
  },
  {
   "slug": "panelo--login-pages-1",
@@ -741,7 +2665,28 @@
   "block": "login-pages-1",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/login-pages/one/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Split login screen: email/password form with social sign-in on the left, grey panel with an orbit of app logos on the right.",
+  "tone": [
+   "minimal",
+   "corporate"
+  ],
+  "theme": "light",
+  "visuals": [
+   "icons",
+   "product-mockup"
+  ],
+  "bestFor": [
+   "saas",
+   "consumer-app",
+   "dashboard-app"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "panelo--profile-pages-3",
@@ -749,7 +2694,29 @@
   "block": "profile-pages-3",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/profile-pages/three/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Contact detail page (CRM): header with actions, contact info, activity timeline and tasks, plus a company info panel.",
+  "tone": [
+   "corporate",
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "icons",
+   "photo"
+  ],
+  "bestFor": [
+   "dashboard-app",
+   "saas",
+   "b2b-service"
+  ],
+  "motion": "light",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": true,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "panelo--login-pages-2",
@@ -757,7 +2724,28 @@
   "block": "login-pages-2",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/login-pages/two/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Split sign-up page: purple gradient panel with a three-step onboarding list on the left, form with Google/GitHub buttons on the right.",
+  "tone": [
+   "bold",
+   "minimal"
+  ],
+  "theme": "mixed",
+  "visuals": [
+   "icons",
+   "typographic"
+  ],
+  "bestFor": [
+   "saas",
+   "consumer-app",
+   "dev-tool"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "panelo--profile-pages-1",
@@ -765,7 +2753,29 @@
   "block": "profile-pages-1",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/profile-pages/one/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Portfolio-style creator profile: patterned banner, avatar, bio, skills and contact card, and case study cards with gradient thumbnails.",
+  "tone": [
+   "playful",
+   "editorial"
+  ],
+  "theme": "light",
+  "visuals": [
+   "photo",
+   "illustration",
+   "typographic"
+  ],
+  "bestFor": [
+   "marketplace",
+   "studio-portfolio",
+   "consumer-app"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": true,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "panelo--login-pages-3",
@@ -773,7 +2783,28 @@
   "block": "login-pages-3",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/login-pages/three/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Login card over a blurred painterly landscape backdrop, with a pixelated art panel, serif headline and minimal fields.",
+  "tone": [
+   "editorial",
+   "warm"
+  ],
+  "theme": "light",
+  "visuals": [
+   "illustration",
+   "typographic"
+  ],
+  "bestFor": [
+   "consumer-app",
+   "ai-agent",
+   "saas"
+  ],
+  "motion": "light",
+  "density": "airy",
+  "copyHeavy": true,
+  "needsImages": true,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "panelo--sales-trend",
@@ -781,7 +2812,28 @@
   "block": "sales-trend",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/charts/sales-chart.tsx",
-  "star": false
+  "star": false,
+  "summary": "Pixel-block monthly bar chart in black and grey with a hover tooltip, revenue total in mono and a weekly/monthly/yearly switch.",
+  "tone": [
+   "technical",
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "data-viz",
+   "typographic"
+  ],
+  "bestFor": [
+   "dashboard-app",
+   "analytics",
+   "fintech"
+  ],
+  "motion": "light",
+  "density": "balanced",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "tooltip clipped at right edge, chart cut off"
  },
  {
   "slug": "panelo--stats-1",
@@ -789,7 +2841,30 @@
   "block": "stats-1",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/stats/one/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Social media dashboard: follower stat cards per channel, revenue area chart, top locations list, post schedule with date strip and a post insights panel.",
+  "tone": [
+   "corporate",
+   "minimal"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "data-viz",
+   "icons",
+   "photo"
+  ],
+  "bestFor": [
+   "dashboard-app",
+   "analytics",
+   "consumer-app"
+  ],
+  "motion": "light",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": true,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "panelo--tables-1",
@@ -797,7 +2872,28 @@
   "block": "tables-1",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/tables/one/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Task manager showing grouped boards by label per project, plus a sortable table view with status, priority, label, due date and assignee columns.",
+  "tone": [
+   "corporate",
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "icons"
+  ],
+  "bestFor": [
+   "dashboard-app",
+   "saas",
+   "b2b-service"
+  ],
+  "motion": "light",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "panelo--stats-3",
@@ -805,7 +2901,29 @@
   "block": "stats-3",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/stats/three/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Crypto portfolio dashboard: balance card with action buttons, portfolio value chart, market leaders, markets table, top assets and gainers in orange accent.",
+  "tone": [
+   "bold",
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "data-viz",
+   "icons"
+  ],
+  "bestFor": [
+   "fintech",
+   "dashboard-app",
+   "analytics"
+  ],
+  "motion": "light",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "cramped 'vs last week' wrapping, card content slightly cut at bottom"
  },
  {
   "slug": "panelo--stats-2",
@@ -813,7 +2931,28 @@
   "block": "stats-2",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/stats/two/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Social analytics overview: donut chart, audience growth line chart, active-time heatmap, age pie chart and a dotted world map, in blue.",
+  "tone": [
+   "corporate",
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "data-viz",
+   "product-mockup"
+  ],
+  "bestFor": [
+   "analytics",
+   "dashboard-app",
+   "saas"
+  ],
+  "motion": "light",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "platform cards and Add Social button clipped at right edge"
  },
  {
   "slug": "panelo--tables-2",
@@ -821,7 +2960,28 @@
   "block": "tables-2",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/tables/two/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Airtable-style data grid with row selection, status chips, connection strength dots, multi-user cursor labels and a footer row count.",
+  "tone": [
+   "corporate",
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "data-viz"
+  ],
+  "bestFor": [
+   "dashboard-app",
+   "saas",
+   "b2b-service"
+  ],
+  "motion": "light",
+  "density": "dense",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "minor",
+  "mobileNote": "table wider than screen, needs horizontal scroll"
  },
  {
   "slug": "panelo--elements-1",
@@ -829,7 +2989,28 @@
   "block": "elements-1",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/elements/one/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Empty-state hero for an AI workforce: faded agent cards stacked above a headline, short copy and an Add Agent button.",
+  "tone": [
+   "minimal",
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "icons"
+  ],
+  "bestFor": [
+   "ai-agent",
+   "saas",
+   "dashboard-app"
+  ],
+  "motion": "light",
+  "density": "airy",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  },
  {
   "slug": "panelo--elements-2",
@@ -837,6 +3018,27 @@
   "block": "elements-2",
   "category": "dashboard parts",
   "file": "components/panelo-ui/blocks/elements/two/index.tsx",
-  "star": false
+  "star": false,
+  "summary": "Command palette mock listing agents and actions with a search field and status footer, above a headline and an Open command menu button.",
+  "tone": [
+   "minimal",
+   "technical"
+  ],
+  "theme": "light",
+  "visuals": [
+   "product-mockup",
+   "icons"
+  ],
+  "bestFor": [
+   "ai-agent",
+   "dev-tool",
+   "saas"
+  ],
+  "motion": "light",
+  "density": "airy",
+  "copyHeavy": true,
+  "needsImages": false,
+  "mobile": "ok",
+  "mobileNote": ""
  }
 ]

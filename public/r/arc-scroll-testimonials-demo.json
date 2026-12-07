@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "arc-scroll-testimonials-demo",
+  "title": "arc-scroll-testimonials-demo",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/arc-scroll-testimonials-demo.json"
+  ],
+  "files": [],
+  "categories": [
+    "testimonials",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

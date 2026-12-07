@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "seam-footer-demo",
+  "title": "seam-footer-demo",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/seam-footer-demo.json"
+  ],
+  "files": [],
+  "categories": [
+    "footer",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

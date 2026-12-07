@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dot-rail-header-demo",
+  "title": "dot-rail-header-demo",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/dot-rail-header-demo.json"
+  ],
+  "files": [],
+  "categories": [
+    "nav-logos",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

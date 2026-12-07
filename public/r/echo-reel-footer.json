@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "echo-reel-footer",
+  "title": "echo-reel-footer",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/echo-reel-footer.json"
+  ],
+  "files": [],
+  "categories": [
+    "footer",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

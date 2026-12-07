@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sentence-form-cta",
+  "title": "sentence-form-cta",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/sentence-form-cta.json"
+  ],
+  "files": [],
+  "categories": [
+    "cta",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

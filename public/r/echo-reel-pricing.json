@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "echo-reel-pricing",
+  "title": "echo-reel-pricing",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/echo-reel-pricing.json"
+  ],
+  "files": [],
+  "categories": [
+    "pricing",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

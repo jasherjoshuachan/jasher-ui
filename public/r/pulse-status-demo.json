@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "pulse-status-demo",
+  "title": "pulse-status-demo",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/pulse-status-demo.json"
+  ],
+  "files": [],
+  "categories": [
+    "stats",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

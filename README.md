@@ -1,31 +1,47 @@
-# jasher-starter
+# jasher-ui
 
-Personal default for new sites and apps. Private: some sections come from registries whose licence is not confirmed.
+A curated shadcn/ui kit and registry: base components, landing-page sections, dashboard parts and motion, picked by Jasher. Browse it at `/catalog`, see it combined at `/showcase`.
 
 ## What's inside
 
-- **Base:** shadcn/ui, Vega preset, all 63 components (`components/ui`).
-- **Sections:** 105 free blocks, browsable at `/catalog`.
-  - keyframeui (heroes, features, pricing, stats, CTAs, footers). Licence UNVERIFIED: no public repo. Keep this repo private.
-  - shadcn-space free tier (MIT). The rest of shadcn-space is paid and not included.
-  - panelo free parts (MIT): stats, tables, charts, profile, login, settings, sidebars.
-- **Motion:** Magic UI pieces (MIT) in `components/ui` (marquee, blur-fade, number-ticker, globe, animated-beam, text-reveal, safari, border-beam, meteors, aurora-text and more).
-- **Showcase:** `/showcase` combines picks plus the motion layer.
+| Source | What | Licence | How it's included |
+|---|---|---|---|
+| shadcn/ui | 63 base components (Vega style) | MIT | Copied |
+| Magic UI | 30 motion components | MIT | Copied |
+| panelo | 23 dashboard parts (stats, tables, charts, profile, login, settings, sidebars) | MIT | Copied |
+| shadcn-space | 25 free sections | MIT | Copied |
+| keyframeui | 57 animated sections | No published licence | **Linked**, installed from keyframeui's own registry |
 
-Defaults marked ★ in the catalog: pricing (jot-pricing, plan-fit-pricing, shadcn-space pricing-01) and footers (keyframeui echo-reel-footer, echo-reel-footer-demo, seam-footer-demo).
+Credits and licence texts: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-## Using it for a new project
+## Use the registry in any project
 
-1. Copy the repo (or use it as a GitHub template once pushed).
-2. Open `/catalog`, pick the sections for the page.
-3. Import them into your page from `components/...` (the catalog page for each section shows its import in `app/catalog/<slug>/page.tsx`).
-4. Delete unused sections and the `app/catalog` and `app/showcase` routes before shipping.
-5. Apply the brand: colours and fonts in `app/globals.css`.
+Add to your project's `components.json`:
 
-## Checks
+```json
+{
+  "registries": {
+    "@jasher": "https://raw.githubusercontent.com/jasherjoshuachan/jasher-ui/main/public/r/{name}.json"
+  }
+}
+```
 
-`scripts/verify.sh` runs the type check, lint and production build.
+Then add any section by name:
 
-## Sources
+```bash
+npx shadcn@latest add @jasher/jot-pricing @jasher/pricing-01 @jasher/number-ticker
+```
 
-Section research and sweep data: `ui-atlas-lab` repo, branch `preset-compare`.
+keyframeui items are pointers: adding `@jasher/jot-pricing` installs it from keyframeui directly.
+
+## Work on this repo
+
+```bash
+npm ci
+./scripts/fetch-linked.sh   # pulls the linked keyframeui sections (not committed)
+npm run dev                 # /catalog and /showcase
+./scripts/verify.sh         # type check, lint, build (runs fetch-linked if needed)
+npx shadcn@latest build     # rebuilds public/r from registry.json
+```
+
+Defaults marked ★ in the catalog: pricing (jot-pricing, plan-fit-pricing, pricing-01) and footers (echo-reel-footer, echo-reel-footer-demo, seam-footer-demo).

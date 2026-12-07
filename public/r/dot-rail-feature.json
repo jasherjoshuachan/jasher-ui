@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dot-rail-feature",
+  "title": "dot-rail-feature",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/dot-rail-feature.json"
+  ],
+  "files": [],
+  "categories": [
+    "features",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

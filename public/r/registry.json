@@ -1,0 +1,3158 @@
+{
+ "$schema": "https://ui.shadcn.com/schema/registry.json",
+ "name": "jasher-ui",
+ "homepage": "https://github.com/jasherjoshuachan/jasher-ui",
+ "items": [
+  {
+   "name": "activity-heatmap",
+   "type": "registry:block",
+   "title": "Activity Heatmap",
+   "description": "Hour-by-day heatmap with a forecast in grey, day to year views, keyboard navigation and a spreadsheet view.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/charts/activity-heatmap.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/charts/activity-heatmap.tsx"
+    }
+   ],
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.2",
+    "lucide-react@^1.73.0"
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json",
+    "https://www.paneloui.com/r/ui-dropdown-menu.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "agent-requests-feature",
+   "type": "registry:block",
+   "title": "agent-requests-feature",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/agent-requests-feature.json"
+   ],
+   "files": [],
+   "categories": [
+    "features",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "agent-session-hero",
+   "type": "registry:block",
+   "title": "agent-session-hero",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/agent-session-hero.json"
+   ],
+   "files": [],
+   "categories": [
+    "hero",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "animated-beam",
+   "type": "registry:ui",
+   "title": "Animated Beam",
+   "description": "An animated beam of light which travels along a path. Useful for showcasing the integration features of a website.",
+   "files": [
+    {
+     "path": "components/ui/animated-beam.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/animated-beam.tsx"
+    }
+   ],
+   "dependencies": [
+    "motion"
+   ],
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "animated-gradient-text",
+   "type": "registry:ui",
+   "title": "Animated Gradient Text",
+   "description": "An animated gradient background which transitions between colors for text.",
+   "files": [
+    {
+     "path": "components/ui/animated-gradient-text.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/animated-gradient-text.tsx"
+    }
+   ],
+   "cssVars": {
+    "theme": {
+     "animate-gradient": "gradient 8s linear infinite"
+    }
+   },
+   "css": {
+    "@keyframes gradient": {
+     "to": {
+      "background-position": "var(--bg-size, 300%) 0"
+     }
+    }
+   },
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "animated-list",
+   "type": "registry:ui",
+   "title": "Animated List",
+   "description": "A list that animates each item in sequence with a delay. Used to showcase notifications or events on your landing page.",
+   "files": [
+    {
+     "path": "components/ui/animated-list.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/animated-list.tsx"
+    }
+   ],
+   "dependencies": [
+    "motion"
+   ],
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "arc-scroll-testimonials-demo",
+   "type": "registry:block",
+   "title": "arc-scroll-testimonials-demo",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/arc-scroll-testimonials-demo.json"
+   ],
+   "files": [],
+   "categories": [
+    "testimonials",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "aurora-text",
+   "type": "registry:ui",
+   "title": "Aurora Text",
+   "description": "A beautiful aurora text effect",
+   "files": [
+    {
+     "path": "components/ui/aurora-text.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/aurora-text.tsx"
+    }
+   ],
+   "cssVars": {
+    "theme": {
+     "animate-aurora": "aurora 8s ease-in-out infinite alternate"
+    }
+   },
+   "css": {
+    "@keyframes aurora": {
+     "0%": {
+      "background-position": "0% 50%",
+      "transform": "rotate(-5deg) scale(0.9)"
+     },
+     "25%": {
+      "background-position": "50% 100%",
+      "transform": "rotate(5deg) scale(1.1)"
+     },
+     "50%": {
+      "background-position": "100% 50%",
+      "transform": "rotate(-3deg) scale(0.95)"
+     },
+     "75%": {
+      "background-position": "50% 0%",
+      "transform": "rotate(3deg) scale(1.05)"
+     },
+     "100%": {
+      "background-position": "0% 50%",
+      "transform": "rotate(-5deg) scale(0.9)"
+     }
+    }
+   },
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "autopilot-hero",
+   "type": "registry:block",
+   "title": "autopilot-hero",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/autopilot-hero.json"
+   ],
+   "files": [],
+   "categories": [
+    "hero",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "avatar-circles",
+   "type": "registry:ui",
+   "title": "Avatar Circles",
+   "description": "Overlapping circles of avatars.",
+   "files": [
+    {
+     "path": "components/ui/avatar-circles.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/avatar-circles.tsx"
+    }
+   ],
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "balance-chart",
+   "type": "registry:block",
+   "title": "Balance Chart",
+   "description": "Stacked monthly balance bars with a breakdown on hover and a table view.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/charts/balance-chart.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/charts/balance-chart.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/charts/finance-data.ts",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/charts/finance-data.ts"
+    }
+   ],
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.2",
+    "lucide-react@^1.73.0"
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "bento-grid",
+   "type": "registry:ui",
+   "title": "Bento Grid",
+   "description": "Bento grid is a layout used to showcase the features of a product in a simple and elegant way.",
+   "files": [
+    {
+     "path": "components/ui/bento-grid.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/bento-grid.tsx"
+    }
+   ],
+   "dependencies": [
+    "@radix-ui/react-icons"
+   ],
+   "registryDependencies": [
+    "button"
+   ],
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "bento-grid-01",
+   "type": "registry:block",
+   "title": "Bento Grid 01 - Customer Testimonials",
+   "description": "Discover authentic feedback from satisfied customers who trust our components to build faster, streamline development workflows, and confidently launch scalable, production-ready applications.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/bento-grid-01/bentogrid.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/bento-grid-01/bentogrid.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/bento-grid-01/AnimatedUiBlock.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/bento-grid-01/AnimatedUiBlock.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/bento-grid-01/ReminderAnimation.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/bento-grid-01/ReminderAnimation.tsx"
+    }
+   ],
+   "categories": [
+    "features",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "registryDependencies": [
+    "badge"
+   ]
+  },
+  {
+   "name": "bento-grid-03",
+   "type": "registry:block",
+   "title": "Bento Grid 03 - Automation Platform",
+   "description": "An automation-focused bento layout pairing a workflow canvas visual with feature highlights covering visual workflow building, AI intelligence, real-time execution, and tool integrations.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/bento-grid-03/index.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/bento-grid-03/index.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/bento-grid-03/bento-grid-header.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/bento-grid-03/bento-grid-header.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/bento-grid-03/feature-grid.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/bento-grid-03/feature-grid.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/bento-grid-03/workflow-tag-cloud.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/bento-grid-03/workflow-tag-cloud.tsx"
+    },
+    {
+     "path": "components/shadcn-space/animations/marquee.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/animations/marquee.tsx"
+    }
+   ],
+   "categories": [
+    "features",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "lucide-react"
+   ],
+   "registryDependencies": [
+    "badge"
+   ]
+  },
+  {
+   "name": "black-box-cta",
+   "type": "registry:block",
+   "title": "black-box-cta",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/black-box-cta.json"
+   ],
+   "files": [],
+   "categories": [
+    "cta",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "black-box-feature",
+   "type": "registry:block",
+   "title": "black-box-feature",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/black-box-feature.json"
+   ],
+   "files": [],
+   "categories": [
+    "features",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "black-box-hero",
+   "type": "registry:block",
+   "title": "black-box-hero",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/black-box-hero.json"
+   ],
+   "files": [],
+   "categories": [
+    "hero",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "blur-fade",
+   "type": "registry:ui",
+   "title": "Blur Fade",
+   "description": "Blur fade in and out animation. Used to smoothly fade in and out content.",
+   "files": [
+    {
+     "path": "components/ui/blur-fade.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/blur-fade.tsx"
+    }
+   ],
+   "dependencies": [
+    "motion"
+   ],
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "border-beam",
+   "type": "registry:ui",
+   "title": "Border Beam",
+   "description": "An animated beam of light which travels along the border of its container.",
+   "files": [
+    {
+     "path": "components/ui/border-beam.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/border-beam.tsx"
+    }
+   ],
+   "dependencies": [
+    "motion"
+   ],
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "calendars-4",
+   "type": "registry:block",
+   "title": "Appointment Calendar",
+   "description": "Booking calendar for studios, salons and clinics: day, week, month and staff views, status and staff filters, stat cards with week-on-week trends, click-a-slot booking, appointment cards with status, a waitlist with auto-fill and undo. Keyline icons.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/calendars/two/appointment-card.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/calendars/two/appointment-card.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/calendars/two/data.ts",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/calendars/two/data.ts"
+    },
+    {
+     "path": "components/panelo-ui/blocks/calendars/two/index.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/calendars/two/index.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/calendars/two/lib.ts",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/calendars/two/lib.ts"
+    },
+    {
+     "path": "components/panelo-ui/blocks/calendars/two/scheduler.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/calendars/two/scheduler.tsx"
+    }
+   ],
+   "dependencies": [
+    "@keyline-icons/react@^2.9.0"
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json",
+    "https://www.paneloui.com/r/ui-checkbox.json",
+    "https://www.paneloui.com/r/ui-dropdown-menu.json",
+    "https://www.paneloui.com/r/ui-popover.json",
+    "https://www.paneloui.com/r/ui-select.json",
+    "https://www.paneloui.com/r/ui-tooltip.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "checkpoint-feature",
+   "type": "registry:block",
+   "title": "checkpoint-feature",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/checkpoint-feature.json"
+   ],
+   "files": [],
+   "categories": [
+    "features",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "contribution-chart",
+   "type": "registry:block",
+   "title": "Contribution Chart",
+   "description": "A year of daily activity as a calendar heatmap or an isometric 3D city of bars, with streak and busiest-day stats, linked hover and keyboard navigation.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/charts/contribution-chart.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/charts/contribution-chart.tsx"
+    }
+   ],
+   "dependencies": [
+    "lucide-react@^1.73.0"
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json",
+    "https://www.paneloui.com/r/ui-toggle-group.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "cta-01",
+   "type": "registry:block",
+   "title": "CTA 01 - Gradient Call-to-Action Banner",
+   "description": "A minimal full width CTA section with soft gradient background, persuasive headline, and primary action button, perfect for converting visitors into leads at the end of any page.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/cta-01/cta.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/cta-01/cta.tsx"
+    }
+   ],
+   "categories": [
+    "cta",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "@iconify/react",
+    "motion"
+   ],
+   "registryDependencies": [
+    "button"
+   ]
+  },
+  {
+   "name": "cta-02",
+   "type": "registry:block",
+   "title": "CTA 02 - Video Background CTA",
+   "description": "A high impact call-to-action section with autoplay background video, bold overlay headline, primary button, and rotating ticker text, perfect for luxury brands or real estate to capture attention instantly.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/cta-02/cta.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/cta-02/cta.tsx"
+    },
+    {
+     "path": "components/shadcn-space/animations/marquee.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/animations/marquee.tsx"
+    }
+   ],
+   "categories": [
+    "cta",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "@iconify/react"
+   ],
+   "registryDependencies": [
+    "separator"
+   ]
+  },
+  {
+   "name": "dot-pattern",
+   "type": "registry:ui",
+   "title": "Dot Pattern",
+   "description": "A background dot pattern made with SVGs, fully customizable using Tailwind CSS.",
+   "files": [
+    {
+     "path": "components/ui/dot-pattern.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/dot-pattern.tsx"
+    }
+   ],
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "dot-rail-feature",
+   "type": "registry:block",
+   "title": "dot-rail-feature",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/dot-rail-feature.json"
+   ],
+   "files": [],
+   "categories": [
+    "features",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "dot-rail-header-demo",
+   "type": "registry:block",
+   "title": "dot-rail-header-demo",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/dot-rail-header-demo.json"
+   ],
+   "files": [],
+   "categories": [
+    "nav-logos",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "echo-reel-footer",
+   "type": "registry:block",
+   "title": "echo-reel-footer",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/echo-reel-footer.json"
+   ],
+   "files": [],
+   "categories": [
+    "footer",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "echo-reel-footer-demo",
+   "type": "registry:block",
+   "title": "echo-reel-footer-demo",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/echo-reel-footer-demo.json"
+   ],
+   "files": [],
+   "categories": [
+    "footer",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "echo-reel-pricing",
+   "type": "registry:block",
+   "title": "echo-reel-pricing",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/echo-reel-pricing.json"
+   ],
+   "files": [],
+   "categories": [
+    "pricing",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "elements-1",
+   "type": "registry:block",
+   "title": "AI Workforce Section",
+   "description": "AI workforce showcase with an agent card strip, centered headline, and add-agent call to action.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/elements/one/data.ts",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/elements/one/data.ts"
+    },
+    {
+     "path": "components/panelo-ui/blocks/elements/one/index.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/elements/one/index.tsx"
+    }
+   ],
+   "dependencies": [
+    "lucide-react@^1.73.0"
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json",
+    "https://www.paneloui.com/r/ui-button.json",
+    "https://www.paneloui.com/r/ui-skeleton.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "elements-2",
+   "type": "registry:block",
+   "title": "AI Workforce Command",
+   "description": "AI workforce section with a command palette of agents and actions.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/elements/two/data.ts",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/elements/two/data.ts"
+    },
+    {
+     "path": "components/panelo-ui/blocks/elements/two/index.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/elements/two/index.tsx"
+    }
+   ],
+   "dependencies": [
+    "lucide-react@^1.73.0"
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json",
+    "https://www.paneloui.com/r/ui-button.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "empty-state-01",
+   "type": "registry:block",
+   "title": "Empty State 01 - No Projects Yet",
+   "description": "A compact, bordered card empty state with a folder icon, heading, description, and a single primary call-to-action, ideal for project lists and dashboards before anything has been created.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/empty-state-01/empty-state.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/empty-state-01/empty-state.tsx"
+    }
+   ],
+   "categories": [
+    "stats",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "registryDependencies": [
+    "button",
+    "empty"
+   ]
+  },
+  {
+   "name": "empty-state-02",
+   "type": "registry:block",
+   "title": "Empty State 02 - Invite Your Team",
+   "description": "A centered empty state with a custom illustration, heading, description, and two calls-to-action for inviting teammates or copying a shareable invite link, complete with an animated copy confirmation.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/empty-state-02/empty-state.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/empty-state-02/empty-state.tsx"
+    }
+   ],
+   "categories": [
+    "stats",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "registryDependencies": [
+    "button",
+    "empty"
+   ]
+  },
+  {
+   "name": "empty-state-06",
+   "type": "registry:block",
+   "title": "Empty State 06 - Chart Data Empty State",
+   "description": "A simple card-based empty state with a chart-themed icon, title, description, and primary connection CTA button, perfect for dashboards before metric data sources are connected.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/empty-state-06/empty-state.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/empty-state-06/empty-state.tsx"
+    }
+   ],
+   "categories": [
+    "stats",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "motion",
+    "lucide-react"
+   ],
+   "registryDependencies": [
+    "button",
+    "empty",
+    "card"
+   ]
+  },
+  {
+   "name": "expanding-hero-demo",
+   "type": "registry:block",
+   "title": "expanding-hero-demo",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/expanding-hero-demo.json"
+   ],
+   "files": [],
+   "categories": [
+    "hero",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "expanding-hero-event-demo",
+   "type": "registry:block",
+   "title": "expanding-hero-event-demo",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/expanding-hero-event-demo.json"
+   ],
+   "files": [],
+   "categories": [
+    "hero",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "expanding-hero-product-demo",
+   "type": "registry:block",
+   "title": "expanding-hero-product-demo",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/expanding-hero-product-demo.json"
+   ],
+   "files": [],
+   "categories": [
+    "hero",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "faq-01",
+   "type": "registry:block",
+   "title": "FAQ 01 - Expandable FAQ Section",
+   "description": "A clean accordion style FAQ section with expandable answers, ideal for agencies or SaaS sites to address common questions, reduce friction, and improve user confidence before conversion.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/faq-01/faq.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/faq-01/faq.tsx"
+    }
+   ],
+   "categories": [
+    "other",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "@iconify/react"
+   ],
+   "registryDependencies": [
+    "badge",
+    "accordion"
+   ]
+  },
+  {
+   "name": "feature-01",
+   "type": "registry:block",
+   "title": "Feature 01 - Feature with Testimonials",
+   "description": "A trust focused feature section combining a highlighted customer testimonial with supporting benefit cards, perfect for product or SaaS pages to showcase social proof and reinforce key advantages.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/feature-01/index.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/feature-01/index.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/feature-01/feature.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/feature-01/feature.tsx"
+    }
+   ],
+   "categories": [
+    "features",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "registryDependencies": [
+    "card",
+    "avatar",
+    "badge",
+    "button"
+   ]
+  },
+  {
+   "name": "feature-02",
+   "type": "registry:block",
+   "title": "Feature 02 - Three Columns Feature with Icons",
+   "description": "A clean three card feature grid with icons and concise copy, built for product or SaaS pages to communicate core benefits clearly while maintaining a developer friendly, scalable layout.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/feature-02/index.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/feature-02/index.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/feature-02/feature.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/feature-02/feature.tsx"
+    }
+   ],
+   "categories": [
+    "features",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "registryDependencies": [
+    "card",
+    "badge",
+    "button"
+   ]
+  },
+  {
+   "name": "feature-24",
+   "type": "registry:block",
+   "title": "Feature 24 - AI Product Feature Section",
+   "description": "A balanced layout combining engaging visuals and structured content to showcase scalable AI solutions, helping modern teams streamline workflows and drive smarter business decisions.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/feature-24/feature.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/feature-24/feature.tsx"
+    },
+    {
+     "path": "components/shadcn-space/animations/marquee.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/animations/marquee.tsx"
+    }
+   ],
+   "categories": [
+    "features",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "registryDependencies": [
+    "badge",
+    "button",
+    "input"
+   ]
+  },
+  {
+   "name": "feature-28",
+   "type": "registry:block",
+   "title": "Feature 28 - Bento Grid with Animated Waves",
+   "description": "A bento-style feature grid highlighting service benefits with icon cards, capped off by an animated gradient wave card for the standout highlight.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/feature-28/index.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/feature-28/index.tsx"
+    },
+    {
+     "path": "components/shadcn-space/animations/GradientWaves.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/animations/GradientWaves.tsx"
+    }
+   ],
+   "categories": [
+    "features",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "motion",
+    "lucide-react",
+    "ogl"
+   ],
+   "registryDependencies": [
+    "badge"
+   ]
+  },
+  {
+   "name": "flickering-grid",
+   "type": "registry:ui",
+   "title": "Flickering Grid",
+   "description": "A flickering grid background made with SVGs, fully customizable using Tailwind CSS.",
+   "files": [
+    {
+     "path": "components/ui/flickering-grid.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/flickering-grid.tsx"
+    }
+   ],
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "footer-01",
+   "type": "registry:block",
+   "title": "Footer 01 - Agency Footer Layout",
+   "description": "A clean multi column footer with brand summary, sitemap links, legal pages, contact details, and social icons, perfect for agencies to provide clarity, trust, and easy navigation.",
+   "files": [
+    {
+     "path": "assets/logo/logo.tsx",
+     "type": "registry:component",
+     "target": "assets/logo/logo.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/footer-01/footer.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/footer-01/footer.tsx"
+    }
+   ],
+   "categories": [
+    "footer",
+    "shadcn-space"
+   ],
+   "registryDependencies": [
+    "separator"
+   ]
+  },
+  {
+   "name": "footer-02",
+   "type": "registry:block",
+   "title": "Footer 02 - Dark Conversion Footer",
+   "description": "A bold dark themed footer with newsletter signup, strong contact CTA, navigation links, and legal pages, ideal for real estate or SaaS websites to drive engagement at the page end.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/footer-02/footer.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/footer-02/footer.tsx"
+    }
+   ],
+   "categories": [
+    "footer",
+    "shadcn-space"
+   ],
+   "registryDependencies": [
+    "button",
+    "input",
+    "separator"
+   ]
+  },
+  {
+   "name": "footer-12",
+   "type": "registry:block",
+   "title": "Footer 12 - Minimal Brand Footer",
+   "description": "A minimal footer with a brand mark and tagline, three link columns, and a bottom bar with copyright and a short notice, in light and dark mode.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/footer-12/footer.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/footer-12/footer.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/footer-12/subfooter.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/footer-12/subfooter.tsx"
+    }
+   ],
+   "categories": [
+    "footer",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "motion"
+   ]
+  },
+  {
+   "name": "footnote-feature",
+   "type": "registry:block",
+   "title": "footnote-feature",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/footnote-feature.json"
+   ],
+   "files": [],
+   "categories": [
+    "features",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "globe",
+   "type": "registry:ui",
+   "title": "Globe",
+   "description": "An autorotating, interactive, and highly performant globe made using WebGL.",
+   "files": [
+    {
+     "path": "components/ui/globe.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/globe.tsx"
+    }
+   ],
+   "dependencies": [
+    "cobe@^0.6.4",
+    "motion"
+   ],
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "glyph-field-cta",
+   "type": "registry:block",
+   "title": "glyph-field-cta",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/glyph-field-cta.json"
+   ],
+   "files": [],
+   "categories": [
+    "cta",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "golden-hour-cta",
+   "type": "registry:block",
+   "title": "golden-hour-cta",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/golden-hour-cta.json"
+   ],
+   "files": [],
+   "categories": [
+    "cta",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "golden-hour-cta-demo",
+   "type": "registry:block",
+   "title": "golden-hour-cta-demo",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/golden-hour-cta-demo.json"
+   ],
+   "files": [],
+   "categories": [
+    "cta",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "golden-hour-features",
+   "type": "registry:block",
+   "title": "golden-hour-features",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/golden-hour-features.json"
+   ],
+   "files": [],
+   "categories": [
+    "features",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "golden-hour-hero",
+   "type": "registry:block",
+   "title": "golden-hour-hero",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/golden-hour-hero.json"
+   ],
+   "files": [],
+   "categories": [
+    "hero",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "hero-01",
+   "type": "registry:block",
+   "title": "Hero 01 - Agency Hero Section",
+   "description": "Clean agency hero section designed for SaaS and startup websites, featuring bold headline, gradient background, trust badges, client logos, and high converting CTAs for lead generation.",
+   "files": [
+    {
+     "path": "assets/logo/logo.tsx",
+     "type": "registry:component",
+     "target": "assets/logo/logo.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/hero-01/index.tsx",
+     "type": "registry:page",
+     "target": "components/shadcn-space/blocks/hero-01/index.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/hero-01/hero.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/hero-01/hero.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/hero-01/header.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/hero-01/header.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/hero-01/brand-slider.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/hero-01/brand-slider.tsx"
+    },
+    {
+     "path": "components/shadcn-space/animations/marquee.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/animations/marquee.tsx"
+    },
+    {
+     "path": "components/shadcn-space/animations/fluid-cursor.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/animations/fluid-cursor.tsx"
+    }
+   ],
+   "categories": [
+    "hero",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "lucide-react",
+    "motion",
+    "@iconify/react"
+   ],
+   "registryDependencies": [
+    "button",
+    "sheet",
+    "navigation-menu"
+   ]
+  },
+  {
+   "name": "hero-02",
+   "type": "registry:block",
+   "title": "Hero 02 - Real Estate Hero Section",
+   "description": "Luxury real estate hero section crafted for property listings, featuring immersive imagery, location highlight, key amenities, pricing details, and prominent Schedule a tour CTA for faster inquiries.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/hero-02/hero.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/hero-02/hero.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/hero-02/seamless-cloud.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/hero-02/seamless-cloud.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/hero-02/navbar.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/hero-02/navbar.tsx"
+    },
+    {
+     "path": "components/shadcn-space/animations/marquee.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/animations/marquee.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/hero-02/index.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/hero-02/index.tsx"
+    }
+   ],
+   "categories": [
+    "hero",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "registryDependencies": [
+    "sheet",
+    "button",
+    "separator"
+   ]
+  },
+  {
+   "name": "hero-03",
+   "type": "registry:block",
+   "title": "Hero 03 - Digital Agency Hero Section",
+   "description": "High-impact digital agency hero section with cinematic background video, bold typography, brand driven headline, and clear CTA, perfect for creative studios and performance-focused marketing websites.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/hero-03/hero.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/hero-03/hero.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/hero-03/navbar.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/hero-03/navbar.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/hero-03/navlink.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/hero-03/navlink.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/hero-03/index.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/hero-03/index.tsx"
+    }
+   ],
+   "categories": [
+    "hero",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "registryDependencies": [
+    "dropdown-menu"
+   ]
+  },
+  {
+   "name": "hero-33",
+   "type": "registry:block",
+   "title": "Hero 33 - Real Estate Hero Section",
+   "description": "A full-bleed real estate hero section with a looping background video, a frosted-glass navbar with contact details, and a two-column headline layout.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/hero-33/index.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/hero-33/index.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/hero-33/hero.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/hero-33/hero.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/hero-33/navbar.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/hero-33/navbar.tsx"
+    },
+    {
+     "path": "assets/logo/logo.tsx",
+     "type": "registry:component",
+     "target": "assets/logo/logo.tsx"
+    }
+   ],
+   "categories": [
+    "hero",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "registryDependencies": [
+    "button",
+    "badge",
+    "sheet",
+    "separator"
+   ]
+  },
+  {
+   "name": "hero-video-dialog",
+   "type": "registry:ui",
+   "title": "Hero Video Dialog",
+   "description": "A hero video dialog component.",
+   "files": [
+    {
+     "path": "components/ui/hero-video-dialog.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/hero-video-dialog.tsx"
+    }
+   ],
+   "dependencies": [
+    "motion"
+   ],
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "iphone",
+   "type": "registry:ui",
+   "title": "iPhone",
+   "description": "A mockup of the iPhone",
+   "files": [
+    {
+     "path": "components/ui/iphone.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/iphone.tsx"
+    }
+   ],
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "jot-hero",
+   "type": "registry:block",
+   "title": "jot-hero",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/jot-hero.json"
+   ],
+   "files": [],
+   "categories": [
+    "hero",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "jot-pricing",
+   "type": "registry:block",
+   "title": "jot-pricing",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/jot-pricing.json"
+   ],
+   "files": [],
+   "categories": [
+    "pricing",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "launch-dock-logos",
+   "type": "registry:block",
+   "title": "launch-dock-logos",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/launch-dock-logos.json"
+   ],
+   "files": [],
+   "categories": [
+    "nav-logos",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "launch-dock-testimonials",
+   "type": "registry:block",
+   "title": "launch-dock-testimonials",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/launch-dock-testimonials.json"
+   ],
+   "files": [],
+   "categories": [
+    "testimonials",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "login-pages-1",
+   "type": "registry:block",
+   "title": "Split Login Page",
+   "description": "Split-screen login with an email/password form, social sign-in buttons, and an animated orbit of app logos.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/login-pages/one/brand-icons.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/login-pages/one/brand-icons.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/login-pages/one/index.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/login-pages/one/index.tsx"
+    }
+   ],
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.2",
+    "lucide-react@^1.73.0"
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json",
+    "https://www.paneloui.com/r/ui-button.json",
+    "https://www.paneloui.com/r/ui-input.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "login-pages-2",
+   "type": "registry:block",
+   "title": "Sign Up Flow",
+   "description": "Three-step sign-up beside a violet art panel that tracks progress: account with validation, workspace with a live URL, then profile.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/login-pages/two/brand-icons.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/login-pages/two/brand-icons.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/login-pages/two/index.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/login-pages/two/index.tsx"
+    }
+   ],
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.2",
+    "lucide-react@^1.73.0"
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json",
+    "https://www.paneloui.com/r/ui-button.json",
+    "https://www.paneloui.com/r/ui-input.json",
+    "https://www.paneloui.com/r/ui-toggle-group.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "login-pages-3",
+   "type": "registry:block",
+   "title": "Painted Login Page",
+   "description": "Editorial login on a paper card over a generated pointillist painting that paints itself in, with a serif headline and a submit that appears when the form is ready.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/login-pages/three/index.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/login-pages/three/index.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/login-pages/three/pointillism.ts",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/login-pages/three/pointillism.ts"
+    }
+   ],
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.2",
+    "lucide-react@^1.73.0"
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json",
+    "https://www.paneloui.com/r/ui-input.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "magic-card",
+   "type": "registry:ui",
+   "title": "Magic Card",
+   "description": "A spotlight effect that follows your mouse cursor and highlights borders on hover.",
+   "files": [
+    {
+     "path": "components/ui/magic-card.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/magic-card.tsx"
+    }
+   ],
+   "dependencies": [
+    "motion"
+   ],
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "margin-note-stats",
+   "type": "registry:block",
+   "title": "margin-note-stats",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/margin-note-stats.json"
+   ],
+   "files": [],
+   "categories": [
+    "stats",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "marquee",
+   "type": "registry:ui",
+   "title": "Marquee",
+   "description": "An infinite scrolling component that can be used to display text, images, or videos.",
+   "files": [
+    {
+     "path": "components/ui/marquee.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/marquee.tsx"
+    }
+   ],
+   "cssVars": {
+    "theme": {
+     "animate-marquee": "marquee var(--duration) infinite linear",
+     "animate-marquee-vertical": "marquee-vertical var(--duration) linear infinite"
+    }
+   },
+   "css": {
+    "@keyframes marquee": {
+     "from": {
+      "transform": "translateX(0)"
+     },
+     "to": {
+      "transform": "translateX(calc(-100% - var(--gap)))"
+     }
+    },
+    "@keyframes marquee-vertical": {
+     "from": {
+      "transform": "translateY(0)"
+     },
+     "to": {
+      "transform": "translateY(calc(-100% - var(--gap)))"
+     }
+    }
+   },
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "meteors",
+   "type": "registry:ui",
+   "title": "Meteors",
+   "description": "A meteor shower effect.",
+   "files": [
+    {
+     "path": "components/ui/meteors.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/meteors.tsx"
+    }
+   ],
+   "cssVars": {
+    "theme": {
+     "animate-meteor": "meteor 5s linear infinite"
+    }
+   },
+   "css": {
+    "@keyframes meteor": {
+     "0%": {
+      "transform": "rotate(var(--angle)) translateX(0)",
+      "opacity": "1"
+     },
+     "70%": {
+      "opacity": "1"
+     },
+     "100%": {
+      "transform": "rotate(var(--angle)) translateX(-500px)",
+      "opacity": "0"
+     }
+    }
+   },
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "nautilus-hero",
+   "type": "registry:block",
+   "title": "nautilus-hero",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/nautilus-hero.json"
+   ],
+   "files": [],
+   "categories": [
+    "hero",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "number-ticker",
+   "type": "registry:ui",
+   "title": "Number Ticker",
+   "description": "Animate numbers to count up or down to a target number",
+   "files": [
+    {
+     "path": "components/ui/number-ticker.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/number-ticker.tsx"
+    }
+   ],
+   "dependencies": [
+    "motion"
+   ],
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "odometer-pricing-demo",
+   "type": "registry:block",
+   "title": "odometer-pricing-demo",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/odometer-pricing-demo.json"
+   ],
+   "files": [],
+   "categories": [
+    "pricing",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "odometer-stats-demo",
+   "type": "registry:block",
+   "title": "odometer-stats-demo",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/odometer-stats-demo.json"
+   ],
+   "files": [],
+   "categories": [
+    "stats",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "orbiting-circles",
+   "type": "registry:ui",
+   "title": "Orbiting Circles",
+   "description": "A collection of circles which move in orbit along a circular path",
+   "files": [
+    {
+     "path": "components/ui/orbiting-circles.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/orbiting-circles.tsx"
+    }
+   ],
+   "cssVars": {
+    "theme": {
+     "animate-orbit": "orbit calc(var(--duration)*1s) linear infinite"
+    }
+   },
+   "css": {
+    "@keyframes orbit": {
+     "0%": {
+      "transform": "rotate(calc(var(--angle) * 1deg)) translateY(calc(var(--radius) * 1px)) rotate(calc(var(--angle) * -1deg))"
+     },
+     "100%": {
+      "transform": "rotate(calc(var(--angle) * 1deg + 360deg)) translateY(calc(var(--radius) * 1px)) rotate(calc((var(--angle) * -1deg) - 360deg))"
+     }
+    }
+   },
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "particles",
+   "type": "registry:ui",
+   "title": "Particles",
+   "description": "Particles are a fun way to add some visual flair to your website. They can be used to create a sense of depth, movement, and interactivity.",
+   "files": [
+    {
+     "path": "components/ui/particles.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/particles.tsx"
+    }
+   ],
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "pie-chart",
+   "type": "registry:block",
+   "title": "Rounded Pie",
+   "description": "Part-to-whole pie with rounded slices and even gaps, shaded by share, with a linked legend that lifts each slice.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/charts/pie-chart.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/charts/pie-chart.tsx"
+    }
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "plan-fit-cta",
+   "type": "registry:block",
+   "title": "plan-fit-cta",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/plan-fit-cta.json"
+   ],
+   "files": [],
+   "categories": [
+    "cta",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "plan-fit-pricing",
+   "type": "registry:block",
+   "title": "plan-fit-pricing",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/plan-fit-pricing.json"
+   ],
+   "files": [],
+   "categories": [
+    "pricing",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "pricing-01",
+   "type": "registry:block",
+   "title": "Pricing 01 - Startup Pricing Plans",
+   "description": "A clean two tier pricing section with feature comparison, highlighted plans, and strong CTAs, suited for agencies, Startups & SaaS to convert visitors by clearly presenting value and monthly subscription options.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/pricing-01/pricing.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/pricing-01/pricing.tsx"
+    }
+   ],
+   "categories": [
+    "pricing",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "registryDependencies": [
+    "card",
+    "badge",
+    "separator",
+    "button"
+   ]
+  },
+  {
+   "name": "pricing-02",
+   "type": "registry:block",
+   "title": "Pricing 02 - Scalable Pricing Table",
+   "description": "A three tier pricing layout with a highlighted recommended plan, feature checklists, and clear CTAs, perfect for any website having pricing section to guide users toward the most valuable subscription option.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/pricing-02/pricing.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/pricing-02/pricing.tsx"
+    }
+   ],
+   "categories": [
+    "pricing",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "registryDependencies": [
+    "card",
+    "badge",
+    "separator",
+    "button"
+   ]
+  },
+  {
+   "name": "pricing-dock-compare-demo",
+   "type": "registry:block",
+   "title": "pricing-dock-compare-demo",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/pricing-dock-compare-demo.json"
+   ],
+   "files": [],
+   "categories": [
+    "pricing",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "pricing-dock-demo",
+   "type": "registry:block",
+   "title": "pricing-dock-demo",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/pricing-dock-demo.json"
+   ],
+   "files": [],
+   "categories": [
+    "pricing",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "pricing-dock-studio-demo",
+   "type": "registry:block",
+   "title": "pricing-dock-studio-demo",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/pricing-dock-studio-demo.json"
+   ],
+   "files": [],
+   "categories": [
+    "pricing",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "profile-pages-1",
+   "type": "registry:block",
+   "title": "Designer Profile",
+   "description": "Designer profile with cover and verified avatar, follow, hire request and message thread, an about card that expands, save-to-list, skills that filter a case-study carousel, and a detail view per project.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/profile-pages/one/actions.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/profile-pages/one/actions.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/profile-pages/one/art.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/profile-pages/one/art.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/profile-pages/one/data.ts",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/profile-pages/one/data.ts"
+    },
+    {
+     "path": "components/panelo-ui/blocks/profile-pages/one/flag.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/profile-pages/one/flag.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/profile-pages/one/index.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/profile-pages/one/index.tsx"
+    }
+   ],
+   "dependencies": [
+    "@remixicon/react@^4.9.0",
+    "lucide-react@^1.73.0"
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json",
+    "https://www.paneloui.com/r/logos-linear.json",
+    "https://www.paneloui.com/r/logos-vercel.json",
+    "https://www.paneloui.com/r/ui-avatar.json",
+    "https://www.paneloui.com/r/ui-checkbox.json",
+    "https://www.paneloui.com/r/ui-dialog.json",
+    "https://www.paneloui.com/r/ui-dropdown-menu.json",
+    "https://www.paneloui.com/r/ui-popover.json",
+    "https://www.paneloui.com/r/ui-select.json",
+    "https://www.paneloui.com/r/ui-textarea.json",
+    "https://www.paneloui.com/r/ui-tooltip.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "profile-pages-3",
+   "type": "registry:block",
+   "title": "CRM Contact Page",
+   "description": "A contact record with no app shell: breadcrumb and Create, the person with email, call, meeting, task, list and edit actions, contact and about panels you reorder by drag or arrow keys, a live local clock, segmented tabs over activity, tasks with a status menu, calls, deals with a stage meter and email, and the company with industries, keywords and links. Create-task, log and edit forms, toasts with Undo. One screen tall at 1280px, each column scrolling on its own. Keyline icons.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/profile-pages/three/data.ts",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/profile-pages/three/data.ts"
+    },
+    {
+     "path": "components/panelo-ui/blocks/profile-pages/three/dialogs.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/profile-pages/three/dialogs.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/profile-pages/three/index.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/profile-pages/three/index.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/profile-pages/three/parts.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/profile-pages/three/parts.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/profile-pages/three/records.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/profile-pages/three/records.tsx"
+    }
+   ],
+   "dependencies": [
+    "@keyline-icons/react@^2.9.0"
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json",
+    "https://www.paneloui.com/r/ui-dialog.json",
+    "https://www.paneloui.com/r/ui-dropdown-menu.json",
+    "https://www.paneloui.com/r/ui-tabs.json",
+    "https://www.paneloui.com/r/ui-tooltip.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "pulse-status-demo",
+   "type": "registry:block",
+   "title": "pulse-status-demo",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/pulse-status-demo.json"
+   ],
+   "files": [],
+   "categories": [
+    "stats",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "rainbow-button",
+   "type": "registry:ui",
+   "title": "Rainbow Button",
+   "description": "An animated button with a rainbow effect.",
+   "files": [
+    {
+     "path": "components/ui/rainbow-button.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/rainbow-button.tsx"
+    }
+   ],
+   "cssVars": {
+    "theme": {
+     "animate-rainbow": "rainbow var(--speed, 2s) infinite linear"
+    },
+    "light": {
+     "color-1": "oklch(66.2% 0.225 25.9)",
+     "color-2": "oklch(60.4% 0.26 302)",
+     "color-3": "oklch(69.6% 0.165 251)",
+     "color-4": "oklch(80.2% 0.134 225)",
+     "color-5": "oklch(90.7% 0.231 133)"
+    },
+    "dark": {
+     "color-1": "oklch(66.2% 0.225 25.9)",
+     "color-2": "oklch(60.4% 0.26 302)",
+     "color-3": "oklch(69.6% 0.165 251)",
+     "color-4": "oklch(80.2% 0.134 225)",
+     "color-5": "oklch(90.7% 0.231 133)"
+    }
+   },
+   "css": {
+    "@keyframes rainbow": {
+     "0%": {
+      "background-position": "0%"
+     },
+     "100%": {
+      "background-position": "200%"
+     }
+    }
+   },
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "relief-feature",
+   "type": "registry:block",
+   "title": "relief-feature",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/relief-feature.json"
+   ],
+   "files": [],
+   "categories": [
+    "features",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "relief-hero",
+   "type": "registry:block",
+   "title": "relief-hero",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/relief-hero.json"
+   ],
+   "files": [],
+   "categories": [
+    "hero",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "reroute-features",
+   "type": "registry:block",
+   "title": "reroute-features",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/reroute-features.json"
+   ],
+   "files": [],
+   "categories": [
+    "features",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "reroute-hero",
+   "type": "registry:block",
+   "title": "reroute-hero",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/reroute-hero.json"
+   ],
+   "files": [],
+   "categories": [
+    "hero",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "retro-grid",
+   "type": "registry:ui",
+   "title": "Retro Grid",
+   "description": "An animated scrolling retro grid effect",
+   "files": [
+    {
+     "path": "components/ui/retro-grid.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/retro-grid.tsx"
+    }
+   ],
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "revenue-chart",
+   "type": "registry:block",
+   "title": "Revenue Lines",
+   "description": "Dual-line revenue chart with keyboard-navigable points and a hover readout.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/charts/revenue-chart.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/charts/revenue-chart.tsx"
+    }
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "ripple",
+   "type": "registry:ui",
+   "title": "Ripple",
+   "description": "An animated ripple effect typically used behind elements to emphasize them.",
+   "files": [
+    {
+     "path": "components/ui/ripple.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/ripple.tsx"
+    }
+   ],
+   "cssVars": {
+    "theme": {
+     "animate-ripple": "ripple var(--duration,2s) ease calc(var(--i, 0)*.2s) infinite"
+    }
+   },
+   "css": {
+    "@keyframes ripple": {
+     "0%, 100%": {
+      "transform": "translate(-50%, -50%) scale(1)"
+     },
+     "50%": {
+      "transform": "translate(-50%, -50%) scale(0.9)"
+     }
+    }
+   },
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "safari",
+   "type": "registry:ui",
+   "title": "Safari",
+   "description": "A safari browser mockup to showcase your website.",
+   "files": [
+    {
+     "path": "components/ui/safari.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/safari.tsx"
+    }
+   ],
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "sales-trend",
+   "type": "registry:block",
+   "title": "Sales Trend",
+   "description": "User-growth pixel chart with a weekly, monthly or yearly toggle and a hover readout.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/charts/sales-chart.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/charts/sales-chart.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/charts/sales-data.ts",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/charts/sales-data.ts"
+    }
+   ],
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.2",
+    "lucide-react@^1.73.0"
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json",
+    "https://www.paneloui.com/r/ui-button.json",
+    "https://www.paneloui.com/r/ui-card.json",
+    "https://www.paneloui.com/r/ui-dropdown-menu.json",
+    "https://www.paneloui.com/r/ui-toggle-group.json",
+    "https://www.paneloui.com/r/ui-tooltip.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "scroll-based-velocity",
+   "type": "registry:ui",
+   "title": "Scroll Based Velocity",
+   "description": "Scrolling text whose speed changes based on scroll speed",
+   "files": [
+    {
+     "path": "components/ui/scroll-based-velocity.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/scroll-based-velocity.tsx"
+    }
+   ],
+   "dependencies": [
+    "motion"
+   ],
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "scroll-progress",
+   "type": "registry:ui",
+   "title": "Scroll Progress",
+   "description": "Animated Scroll Progress for your pages",
+   "files": [
+    {
+     "path": "components/ui/scroll-progress.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/scroll-progress.tsx"
+    }
+   ],
+   "dependencies": [
+    "motion"
+   ],
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "seam-footer-demo",
+   "type": "registry:block",
+   "title": "seam-footer-demo",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/seam-footer-demo.json"
+   ],
+   "files": [],
+   "categories": [
+    "footer",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "sentence-form-cta",
+   "type": "registry:block",
+   "title": "sentence-form-cta",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/sentence-form-cta.json"
+   ],
+   "files": [],
+   "categories": [
+    "cta",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "settings-1",
+   "type": "registry:block",
+   "title": "Appearance Settings",
+   "description": "Appearance settings page with no app shell: company logo upload, brand colour swatches with a custom hex that tints the page live, theme and table-density picture cards, a sidebar switch and select, and Save and Cancel.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/settings/one/index.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/settings/one/index.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/settings/one/thumbnails.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/settings/one/thumbnails.tsx"
+    }
+   ],
+   "dependencies": [
+    "@ui-sdk/react@0.1.0-beta.2",
+    "lucide-react@^1.73.0"
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json",
+    "https://www.paneloui.com/r/ui-button.json",
+    "https://www.paneloui.com/r/ui-dropdown-menu.json",
+    "https://www.paneloui.com/r/ui-input.json",
+    "https://www.paneloui.com/r/ui-select.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "shimmer-button",
+   "type": "registry:ui",
+   "title": "Shimmer Button",
+   "description": "A button with a shimmering light which travels around the perimeter.",
+   "files": [
+    {
+     "path": "components/ui/shimmer-button.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/shimmer-button.tsx"
+    }
+   ],
+   "cssVars": {
+    "theme": {
+     "animate-shimmer-slide": "shimmer-slide var(--speed) ease-in-out infinite alternate",
+     "animate-spin-around": "spin-around calc(var(--speed) * 2) infinite linear"
+    }
+   },
+   "css": {
+    "@keyframes shimmer-slide": {
+     "to": {
+      "transform": "translate(calc(100cqw - 100%), 0)"
+     }
+    },
+    "@keyframes spin-around": {
+     "0%": {
+      "transform": "translateZ(0) rotate(0)"
+     },
+     "15%, 35%": {
+      "transform": "translateZ(0) rotate(90deg)"
+     },
+     "65%, 85%": {
+      "transform": "translateZ(0) rotate(270deg)"
+     },
+     "100%": {
+      "transform": "translateZ(0) rotate(360deg)"
+     }
+    }
+   },
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "shine-border",
+   "type": "registry:ui",
+   "title": "Shine Border",
+   "description": "Shine border is an animated background border effect.",
+   "files": [
+    {
+     "path": "components/ui/shine-border.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/shine-border.tsx"
+    }
+   ],
+   "cssVars": {
+    "theme": {
+     "animate-shine": "shine var(--duration) infinite linear"
+    }
+   },
+   "css": {
+    "@keyframes shine": {
+     "0%": {
+      "background-position": "0% 0%"
+     },
+     "50%": {
+      "background-position": "100% 100%"
+     },
+     "to": {
+      "background-position": "0% 0%"
+     }
+    }
+   },
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "sidebars-3",
+   "type": "registry:block",
+   "title": "Resource Sidebar",
+   "description": "Icon rail beside a resource panel: pages with a More flyout, a scrolling list of emoji collections and a pinned import action. Four layouts, every list a prop, Keyline icons.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/sidebars/one/data.ts",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/sidebars/one/data.ts"
+    },
+    {
+     "path": "components/panelo-ui/blocks/sidebars/one/index.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/sidebars/one/index.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/sidebars/one/sidebar.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/sidebars/one/sidebar.tsx"
+    }
+   ],
+   "dependencies": [
+    "@keyline-icons/react@^2.9.0"
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json",
+    "https://www.paneloui.com/r/ui-dropdown-menu.json",
+    "https://www.paneloui.com/r/ui-scroll-area.json",
+    "https://www.paneloui.com/r/ui-tooltip.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "sidebars-4",
+   "type": "registry:block",
+   "title": "Workspace Sidebar",
+   "description": "Workspace sidebar with a switcher, a search that filters every item (press / to focus), folding navigation, a tree of spaces with inline create, and an upgrade card. Every list a prop, Keyline icons.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/sidebars/two/data.ts",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/sidebars/two/data.ts"
+    },
+    {
+     "path": "components/panelo-ui/blocks/sidebars/two/index.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/sidebars/two/index.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/sidebars/two/sidebar.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/sidebars/two/sidebar.tsx"
+    }
+   ],
+   "dependencies": [
+    "@keyline-icons/react@^2.9.0",
+    "@ui-sdk/react@0.1.0-beta.2"
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json",
+    "https://www.paneloui.com/r/ui-dropdown-menu.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "skyline-cta",
+   "type": "registry:block",
+   "title": "skyline-cta",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/skyline-cta.json"
+   ],
+   "files": [],
+   "categories": [
+    "cta",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "skyline-hero",
+   "type": "registry:block",
+   "title": "skyline-hero",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/skyline-hero.json"
+   ],
+   "files": [],
+   "categories": [
+    "hero",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "skyline-stats",
+   "type": "registry:block",
+   "title": "skyline-stats",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/skyline-stats.json"
+   ],
+   "files": [],
+   "categories": [
+    "stats",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "skyline-stats-demo",
+   "type": "registry:block",
+   "title": "skyline-stats-demo",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/skyline-stats-demo.json"
+   ],
+   "files": [],
+   "categories": [
+    "stats",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "slice-gallery-hero-demo",
+   "type": "registry:block",
+   "title": "slice-gallery-hero-demo",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/slice-gallery-hero-demo.json"
+   ],
+   "files": [],
+   "categories": [
+    "hero",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "slide-puzzle-cta",
+   "type": "registry:block",
+   "title": "slide-puzzle-cta",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/slide-puzzle-cta.json"
+   ],
+   "files": [],
+   "categories": [
+    "cta",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "standings-feature",
+   "type": "registry:block",
+   "title": "standings-feature",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/standings-feature.json"
+   ],
+   "files": [],
+   "categories": [
+    "features",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "standings-hero",
+   "type": "registry:block",
+   "title": "standings-hero",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/standings-hero.json"
+   ],
+   "files": [],
+   "categories": [
+    "hero",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "statistics-01",
+   "type": "registry:block",
+   "title": "Statistics 01 - KPI Summary Cards",
+   "description": "A compact statistics section with KPI cards highlighting earnings, expenses, weekly sales, and orders, ideal for admin dashboards to surface key business metrics at a glance.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/statistics-01/statistics.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/statistics-01/statistics.tsx"
+    }
+   ],
+   "categories": [
+    "stats",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "lucide-react"
+   ],
+   "registryDependencies": [
+    "badge",
+    "button",
+    "card",
+    "separator"
+   ]
+  },
+  {
+   "name": "statistics-02",
+   "type": "registry:block",
+   "title": "Statistics 02 - Business Metrics Bar",
+   "description": "A horizontal KPI bar displaying orders, sales, profit, and expenses with weekly change indicators, ideal for dashboards to monitor short-term performance and trends at a glance.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/statistics-02/statistics.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/statistics-02/statistics.tsx"
+    }
+   ],
+   "categories": [
+    "stats",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "lucide-react"
+   ],
+   "registryDependencies": [
+    "card",
+    "badge"
+   ]
+  },
+  {
+   "name": "stats-1",
+   "type": "registry:block",
+   "title": "Social Overview",
+   "description": "Social media KPI page: a stat card per channel with week-on-week change, a revenue area chart with hover and keyboard readout, audience by location, age and gender, a posting week with post cards, and per-post insights. Date range, CSV export, Keyline icons.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/stats/one/chart.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/stats/one/chart.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/stats/one/data.ts",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/stats/one/data.ts"
+    },
+    {
+     "path": "components/panelo-ui/blocks/stats/one/index.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/stats/one/index.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/stats/one/overview.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/stats/one/overview.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/stats/one/parts.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/stats/one/parts.tsx"
+    }
+   ],
+   "dependencies": [
+    "@keyline-icons/react@^2.9.0"
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json",
+    "https://www.paneloui.com/r/ui-dropdown-menu.json",
+    "https://www.paneloui.com/r/ui-popover.json",
+    "https://www.paneloui.com/r/ui-select.json",
+    "https://www.paneloui.com/r/ui-tooltip.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "stats-2",
+   "type": "registry:block",
+   "title": "Dashboard Overview",
+   "description": "Social dashboard: a goal gauge with a segment per channel, channel cards, follower share and a year of engagement with a split readout, a day-by-hour activity heatmap with channel filters and a named peak, audience by age and a dot-matrix world map by country.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/stats/two/charts.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/stats/two/charts.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/stats/two/data.ts",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/stats/two/data.ts"
+    },
+    {
+     "path": "components/panelo-ui/blocks/stats/two/index.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/stats/two/index.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/stats/two/overview.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/stats/two/overview.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/stats/two/parts.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/stats/two/parts.tsx"
+    }
+   ],
+   "dependencies": [
+    "@keyline-icons/react@^2.9.0"
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json",
+    "https://www.paneloui.com/r/ui-popover.json",
+    "https://www.paneloui.com/r/ui-select.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "stats-3",
+   "type": "registry:block",
+   "title": "Crypto Portfolio",
+   "description": "Crypto portfolio page: tickers, market leaders by volume, a portfolio line with a scrubber and readout, a markets table with search, filters, sort, trend window and CSV export, a live balance with deposit, withdraw, swap and transfer, top assets and a gainers watchlist.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/stats/three/chart.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/stats/three/chart.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/stats/three/data.ts",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/stats/three/data.ts"
+    },
+    {
+     "path": "components/panelo-ui/blocks/stats/three/index.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/stats/three/index.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/stats/three/overview.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/stats/three/overview.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/stats/three/parts.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/stats/three/parts.tsx"
+    }
+   ],
+   "dependencies": [
+    "@keyline-icons/react@^2.9.0"
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json",
+    "https://www.paneloui.com/r/ui-checkbox.json",
+    "https://www.paneloui.com/r/ui-dropdown-menu.json",
+    "https://www.paneloui.com/r/ui-popover.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "sticky-deck-pricing-demo",
+   "type": "registry:block",
+   "title": "sticky-deck-pricing-demo",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/sticky-deck-pricing-demo.json"
+   ],
+   "files": [],
+   "categories": [
+    "pricing",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "swarm-hero",
+   "type": "registry:block",
+   "title": "swarm-hero",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/swarm-hero.json"
+   ],
+   "files": [],
+   "categories": [
+    "hero",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "tables-1",
+   "type": "registry:block",
+   "title": "Task Table",
+   "description": "Project task table with search, filters, sort and per-group pages: an Overview of grouped project panels, a List and a classic Table view with sortable columns. Container-responsive, Keyline icons.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/tables/one/data.ts",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/tables/one/data.ts"
+    },
+    {
+     "path": "components/panelo-ui/blocks/tables/one/index.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/tables/one/index.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/tables/one/parts.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/tables/one/parts.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/tables/one/task-table.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/tables/one/task-table.tsx"
+    }
+   ],
+   "dependencies": [
+    "@keyline-icons/react@^2.9.0"
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json",
+    "https://www.paneloui.com/r/ui-dropdown-menu.json",
+    "https://www.paneloui.com/r/ui-input.json",
+    "https://www.paneloui.com/r/ui-scroll-area.json",
+    "https://www.paneloui.com/r/ui-tooltip.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "tables-2",
+   "type": "registry:block",
+   "title": "Records Table",
+   "description": "Database-style records table for any row type: saved views, column filters, header sort, search, row selection, drag to reorder, pages, CSV export and live presence. Pinned first column on small screens, Keyline icons.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/tables/two/columns.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/tables/two/columns.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/tables/two/data.ts",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/tables/two/data.ts"
+    },
+    {
+     "path": "components/panelo-ui/blocks/tables/two/index.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/tables/two/index.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/tables/two/records-table.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/tables/two/records-table.tsx"
+    }
+   ],
+   "dependencies": [
+    "@keyline-icons/react@^2.9.0"
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json",
+    "https://www.paneloui.com/r/ui-checkbox.json",
+    "https://www.paneloui.com/r/ui-dropdown-menu.json",
+    "https://www.paneloui.com/r/ui-input.json",
+    "https://www.paneloui.com/r/ui-tooltip.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "tally-stats",
+   "type": "registry:block",
+   "title": "tally-stats",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/tally-stats.json"
+   ],
+   "files": [],
+   "categories": [
+    "stats",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "testimonial-01",
+   "type": "registry:block",
+   "title": "Testimonial 01 - Bento Grid Testimonials",
+   "description": "A multi card testimonial section combining customer quotes, imagery, and performance stats, ideal for showcasing social proof, building trust, and reinforcing brand credibility across product or agency websites.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/testimonial-01/testimonial.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/testimonial-01/testimonial.tsx"
+    }
+   ],
+   "categories": [
+    "testimonials",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "card",
+    "badge"
+   ]
+  },
+  {
+   "name": "testimonial-02",
+   "type": "registry:block",
+   "title": "Testimonial 02 - Testimonial Slider Showcase",
+   "description": "A clean testimonial slider with customer photo, detailed quote, navigation controls, and partner logos\u2014perfect for highlighting success stories and building instant trust on landing pages.",
+   "files": [
+    {
+     "path": "components/shadcn-space/blocks/testimonial-02/testimonial.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/testimonial-02/testimonial.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/testimonial-02/index.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/testimonial-02/index.tsx"
+    },
+    {
+     "path": "components/shadcn-space/blocks/testimonial-02/brand-slider.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/blocks/testimonial-02/brand-slider.tsx"
+    },
+    {
+     "path": "components/shadcn-space/animations/marquee.tsx",
+     "type": "registry:component",
+     "target": "components/shadcn-space/animations/marquee.tsx"
+    }
+   ],
+   "categories": [
+    "testimonials",
+    "shadcn-space"
+   ],
+   "dependencies": [
+    "@iconify/react",
+    "motion"
+   ],
+   "registryDependencies": [
+    "badge",
+    "carousel"
+   ]
+  },
+  {
+   "name": "text-animate",
+   "type": "registry:ui",
+   "title": "Text Animate",
+   "description": "A text animation component that animates text using a variety of different animations.",
+   "files": [
+    {
+     "path": "components/ui/text-animate.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/text-animate.tsx"
+    }
+   ],
+   "dependencies": [
+    "motion"
+   ],
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "text-reveal",
+   "type": "registry:ui",
+   "title": "Text Reveal",
+   "description": "Fade in text as you scroll down the page.",
+   "files": [
+    {
+     "path": "components/ui/text-reveal.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/text-reveal.tsx"
+    }
+   ],
+   "dependencies": [
+    "motion"
+   ],
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  },
+  {
+   "name": "throughline-feature",
+   "type": "registry:block",
+   "title": "throughline-feature",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/throughline-feature.json"
+   ],
+   "files": [],
+   "categories": [
+    "features",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "throughline-hero",
+   "type": "registry:block",
+   "title": "throughline-hero",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/throughline-hero.json"
+   ],
+   "files": [],
+   "categories": [
+    "hero",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "tilt-card-feature-grid-demo",
+   "type": "registry:block",
+   "title": "tilt-card-feature-grid-demo",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/tilt-card-feature-grid-demo.json"
+   ],
+   "files": [],
+   "categories": [
+    "features",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "tilt-card-pricing-demo",
+   "type": "registry:block",
+   "title": "tilt-card-pricing-demo",
+   "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+   "registryDependencies": [
+    "https://keyframeui.com/r/tilt-card-pricing-demo.json"
+   ],
+   "files": [],
+   "categories": [
+    "pricing",
+    "keyframeui"
+   ]
+  },
+  {
+   "name": "trends-chart",
+   "type": "registry:block",
+   "title": "Trends Chart",
+   "description": "Three-series marketing trends chart with keyboard navigation.",
+   "files": [
+    {
+     "path": "components/panelo-ui/blocks/charts/trends-chart.tsx",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/charts/trends-chart.tsx"
+    },
+    {
+     "path": "components/panelo-ui/blocks/charts/trends-data.ts",
+     "type": "registry:file",
+     "target": "components/panelo-ui/blocks/charts/trends-data.ts"
+    }
+   ],
+   "dependencies": [
+    "lucide-react@^1.73.0"
+   ],
+   "registryDependencies": [
+    "https://www.paneloui.com/r/panelo-theme.json",
+    "https://www.paneloui.com/r/lib-utils.json",
+    "https://www.paneloui.com/r/ui-dropdown-menu.json"
+   ],
+   "categories": [
+    "dashboard parts",
+    "panelo"
+   ]
+  },
+  {
+   "name": "word-rotate",
+   "type": "registry:ui",
+   "title": "Word Rotate",
+   "description": "A vertical rotation of words",
+   "files": [
+    {
+     "path": "components/ui/word-rotate.tsx",
+     "type": "registry:ui",
+     "target": "components/ui/word-rotate.tsx"
+    }
+   ],
+   "dependencies": [
+    "motion"
+   ],
+   "categories": [
+    "motion",
+    "magicui"
+   ]
+  }
+ ]
+}

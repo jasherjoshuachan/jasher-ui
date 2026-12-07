@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "golden-hour-hero",
+  "title": "golden-hour-hero",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/golden-hour-hero.json"
+  ],
+  "files": [],
+  "categories": [
+    "hero",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

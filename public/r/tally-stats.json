@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tally-stats",
+  "title": "tally-stats",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/tally-stats.json"
+  ],
+  "files": [],
+  "categories": [
+    "stats",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

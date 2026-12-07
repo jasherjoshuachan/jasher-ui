@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "expanding-hero-demo",
+  "title": "expanding-hero-demo",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/expanding-hero-demo.json"
+  ],
+  "files": [],
+  "categories": [
+    "hero",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "skyline-stats-demo",
+  "title": "skyline-stats-demo",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/skyline-stats-demo.json"
+  ],
+  "files": [],
+  "categories": [
+    "stats",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

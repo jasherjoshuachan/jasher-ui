@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "reroute-features",
+  "title": "reroute-features",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/reroute-features.json"
+  ],
+  "files": [],
+  "categories": [
+    "features",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

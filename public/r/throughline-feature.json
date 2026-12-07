@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "throughline-feature",
+  "title": "throughline-feature",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/throughline-feature.json"
+  ],
+  "files": [],
+  "categories": [
+    "features",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "golden-hour-cta-demo",
+  "title": "golden-hour-cta-demo",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/golden-hour-cta-demo.json"
+  ],
+  "files": [],
+  "categories": [
+    "cta",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

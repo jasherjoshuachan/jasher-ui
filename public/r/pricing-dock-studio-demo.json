@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "pricing-dock-studio-demo",
+  "title": "pricing-dock-studio-demo",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/pricing-dock-studio-demo.json"
+  ],
+  "files": [],
+  "categories": [
+    "pricing",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

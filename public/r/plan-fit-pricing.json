@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "plan-fit-pricing",
+  "title": "plan-fit-pricing",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/plan-fit-pricing.json"
+  ],
+  "files": [],
+  "categories": [
+    "pricing",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

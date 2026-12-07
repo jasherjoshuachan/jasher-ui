@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "launch-dock-logos",
+  "title": "launch-dock-logos",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/launch-dock-logos.json"
+  ],
+  "files": [],
+  "categories": [
+    "nav-logos",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

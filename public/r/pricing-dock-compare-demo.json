@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "pricing-dock-compare-demo",
+  "title": "pricing-dock-compare-demo",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/pricing-dock-compare-demo.json"
+  ],
+  "files": [],
+  "categories": [
+    "pricing",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

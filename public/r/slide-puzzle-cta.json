@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "slide-puzzle-cta",
+  "title": "slide-puzzle-cta",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/slide-puzzle-cta.json"
+  ],
+  "files": [],
+  "categories": [
+    "cta",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "plan-fit-cta",
+  "title": "plan-fit-cta",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/plan-fit-cta.json"
+  ],
+  "files": [],
+  "categories": [
+    "cta",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

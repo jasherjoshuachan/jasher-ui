@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "jot-pricing",
+  "title": "jot-pricing",
+  "description": "Linked from keyframeui (installed from keyframeui's own registry).",
+  "registryDependencies": [
+    "https://keyframeui.com/r/jot-pricing.json"
+  ],
+  "files": [],
+  "categories": [
+    "pricing",
+    "keyframeui"
+  ],
+  "type": "registry:block"
+}

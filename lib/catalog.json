@@ -1,0 +1,842 @@
+[
+ {
+  "slug": "keyframeui--arc-scroll-testimonials-demo",
+  "registry": "keyframeui",
+  "block": "arc-scroll-testimonials-demo",
+  "category": "testimonials",
+  "file": "components/arc-scroll-testimonials-demo.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--expanding-hero-demo",
+  "registry": "keyframeui",
+  "block": "expanding-hero-demo",
+  "category": "hero",
+  "file": "components/expanding-hero-demo.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--expanding-hero-event-demo",
+  "registry": "keyframeui",
+  "block": "expanding-hero-event-demo",
+  "category": "hero",
+  "file": "components/expanding-hero-event-demo.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--expanding-hero-product-demo",
+  "registry": "keyframeui",
+  "block": "expanding-hero-product-demo",
+  "category": "hero",
+  "file": "components/expanding-hero-product-demo.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--odometer-pricing-demo",
+  "registry": "keyframeui",
+  "block": "odometer-pricing-demo",
+  "category": "pricing",
+  "file": "components/odometer-pricing-demo.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--odometer-stats-demo",
+  "registry": "keyframeui",
+  "block": "odometer-stats-demo",
+  "category": "stats",
+  "file": "components/odometer-stats-demo.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--slice-gallery-hero-demo",
+  "registry": "keyframeui",
+  "block": "slice-gallery-hero-demo",
+  "category": "hero",
+  "file": "components/slice-gallery-hero-demo.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--sticky-deck-pricing-demo",
+  "registry": "keyframeui",
+  "block": "sticky-deck-pricing-demo",
+  "category": "pricing",
+  "file": "components/sticky-deck-pricing-demo.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--tilt-card-feature-grid-demo",
+  "registry": "keyframeui",
+  "block": "tilt-card-feature-grid-demo",
+  "category": "features",
+  "file": "components/tilt-card-feature-grid-demo.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--tilt-card-pricing-demo",
+  "registry": "keyframeui",
+  "block": "tilt-card-pricing-demo",
+  "category": "pricing",
+  "file": "components/tilt-card-pricing-demo.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--autopilot-hero",
+  "registry": "keyframeui",
+  "block": "autopilot-hero",
+  "category": "hero",
+  "file": "components/autopilot-hero.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--dot-rail-header-demo",
+  "registry": "keyframeui",
+  "block": "dot-rail-header-demo",
+  "category": "nav-logos",
+  "file": "components/dot-rail-header-demo.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--echo-reel-footer-demo",
+  "registry": "keyframeui",
+  "block": "echo-reel-footer-demo",
+  "category": "footer",
+  "file": "components/echo-reel-footer-demo.tsx",
+  "star": true
+ },
+ {
+  "slug": "keyframeui--golden-hour-cta-demo",
+  "registry": "keyframeui",
+  "block": "golden-hour-cta-demo",
+  "category": "cta",
+  "file": "components/golden-hour-cta-demo.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--pricing-dock-compare-demo",
+  "registry": "keyframeui",
+  "block": "pricing-dock-compare-demo",
+  "category": "pricing",
+  "file": "components/pricing-dock-compare-demo.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--pricing-dock-demo",
+  "registry": "keyframeui",
+  "block": "pricing-dock-demo",
+  "category": "pricing",
+  "file": "components/pricing-dock-demo.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--pricing-dock-studio-demo",
+  "registry": "keyframeui",
+  "block": "pricing-dock-studio-demo",
+  "category": "pricing",
+  "file": "components/pricing-dock-studio-demo.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--pulse-status-demo",
+  "registry": "keyframeui",
+  "block": "pulse-status-demo",
+  "category": "stats",
+  "file": "components/pulse-status-demo.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--seam-footer-demo",
+  "registry": "keyframeui",
+  "block": "seam-footer-demo",
+  "category": "footer",
+  "file": "components/seam-footer-demo.tsx",
+  "star": true
+ },
+ {
+  "slug": "keyframeui--skyline-stats-demo",
+  "registry": "keyframeui",
+  "block": "skyline-stats-demo",
+  "category": "stats",
+  "file": "components/skyline-stats-demo.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--agent-requests-feature",
+  "registry": "keyframeui",
+  "block": "agent-requests-feature",
+  "category": "features",
+  "file": "components/agent-requests-feature.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--agent-session-hero",
+  "registry": "keyframeui",
+  "block": "agent-session-hero",
+  "category": "hero",
+  "file": "components/agent-session-hero.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--footnote-feature",
+  "registry": "keyframeui",
+  "block": "footnote-feature",
+  "category": "features",
+  "file": "components/footnote-feature.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--glyph-field-cta",
+  "registry": "keyframeui",
+  "block": "glyph-field-cta",
+  "category": "cta",
+  "file": "components/glyph-field-cta.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--golden-hour-cta",
+  "registry": "keyframeui",
+  "block": "golden-hour-cta",
+  "category": "cta",
+  "file": "components/golden-hour-cta.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--golden-hour-features",
+  "registry": "keyframeui",
+  "block": "golden-hour-features",
+  "category": "features",
+  "file": "components/golden-hour-features.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--golden-hour-hero",
+  "registry": "keyframeui",
+  "block": "golden-hour-hero",
+  "category": "hero",
+  "file": "components/golden-hour-hero.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--margin-note-stats",
+  "registry": "keyframeui",
+  "block": "margin-note-stats",
+  "category": "stats",
+  "file": "components/margin-note-stats.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--sentence-form-cta",
+  "registry": "keyframeui",
+  "block": "sentence-form-cta",
+  "category": "cta",
+  "file": "components/sentence-form-cta.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--dot-rail-feature",
+  "registry": "keyframeui",
+  "block": "dot-rail-feature",
+  "category": "features",
+  "file": "components/dot-rail-feature.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--jot-hero",
+  "registry": "keyframeui",
+  "block": "jot-hero",
+  "category": "hero",
+  "file": "components/jot-hero.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--jot-pricing",
+  "registry": "keyframeui",
+  "block": "jot-pricing",
+  "category": "pricing",
+  "file": "components/jot-pricing.tsx",
+  "star": true
+ },
+ {
+  "slug": "keyframeui--launch-dock-logos",
+  "registry": "keyframeui",
+  "block": "launch-dock-logos",
+  "category": "nav-logos",
+  "file": "components/launch-dock-logos.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--launch-dock-testimonials",
+  "registry": "keyframeui",
+  "block": "launch-dock-testimonials",
+  "category": "testimonials",
+  "file": "components/launch-dock-testimonials.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--skyline-cta",
+  "registry": "keyframeui",
+  "block": "skyline-cta",
+  "category": "cta",
+  "file": "components/skyline-cta.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--skyline-hero",
+  "registry": "keyframeui",
+  "block": "skyline-hero",
+  "category": "hero",
+  "file": "components/skyline-hero.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--skyline-stats",
+  "registry": "keyframeui",
+  "block": "skyline-stats",
+  "category": "stats",
+  "file": "components/skyline-stats.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--throughline-feature",
+  "registry": "keyframeui",
+  "block": "throughline-feature",
+  "category": "features",
+  "file": "components/throughline-feature.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--throughline-hero",
+  "registry": "keyframeui",
+  "block": "throughline-hero",
+  "category": "hero",
+  "file": "components/throughline-hero.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--black-box-cta",
+  "registry": "keyframeui",
+  "block": "black-box-cta",
+  "category": "cta",
+  "file": "components/black-box-cta.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--black-box-feature",
+  "registry": "keyframeui",
+  "block": "black-box-feature",
+  "category": "features",
+  "file": "components/black-box-feature.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--black-box-hero",
+  "registry": "keyframeui",
+  "block": "black-box-hero",
+  "category": "hero",
+  "file": "components/black-box-hero.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--echo-reel-footer",
+  "registry": "keyframeui",
+  "block": "echo-reel-footer",
+  "category": "footer",
+  "file": "components/echo-reel-footer.tsx",
+  "star": true
+ },
+ {
+  "slug": "keyframeui--echo-reel-pricing",
+  "registry": "keyframeui",
+  "block": "echo-reel-pricing",
+  "category": "pricing",
+  "file": "components/echo-reel-pricing.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--plan-fit-cta",
+  "registry": "keyframeui",
+  "block": "plan-fit-cta",
+  "category": "cta",
+  "file": "components/plan-fit-cta.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--plan-fit-pricing",
+  "registry": "keyframeui",
+  "block": "plan-fit-pricing",
+  "category": "pricing",
+  "file": "components/plan-fit-pricing.tsx",
+  "star": true
+ },
+ {
+  "slug": "keyframeui--slide-puzzle-cta",
+  "registry": "keyframeui",
+  "block": "slide-puzzle-cta",
+  "category": "cta",
+  "file": "components/slide-puzzle-cta.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--standings-feature",
+  "registry": "keyframeui",
+  "block": "standings-feature",
+  "category": "features",
+  "file": "components/standings-feature.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--standings-hero",
+  "registry": "keyframeui",
+  "block": "standings-hero",
+  "category": "hero",
+  "file": "components/standings-hero.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--checkpoint-feature",
+  "registry": "keyframeui",
+  "block": "checkpoint-feature",
+  "category": "features",
+  "file": "components/checkpoint-feature.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--nautilus-hero",
+  "registry": "keyframeui",
+  "block": "nautilus-hero",
+  "category": "hero",
+  "file": "components/nautilus-hero.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--relief-feature",
+  "registry": "keyframeui",
+  "block": "relief-feature",
+  "category": "features",
+  "file": "components/relief-feature.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--relief-hero",
+  "registry": "keyframeui",
+  "block": "relief-hero",
+  "category": "hero",
+  "file": "components/relief-hero.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--reroute-features",
+  "registry": "keyframeui",
+  "block": "reroute-features",
+  "category": "features",
+  "file": "components/reroute-features.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--reroute-hero",
+  "registry": "keyframeui",
+  "block": "reroute-hero",
+  "category": "hero",
+  "file": "components/reroute-hero.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--swarm-hero",
+  "registry": "keyframeui",
+  "block": "swarm-hero",
+  "category": "hero",
+  "file": "components/swarm-hero.tsx",
+  "star": false
+ },
+ {
+  "slug": "keyframeui--tally-stats",
+  "registry": "keyframeui",
+  "block": "tally-stats",
+  "category": "stats",
+  "file": "components/tally-stats.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--activity-heatmap",
+  "registry": "panelo",
+  "block": "activity-heatmap",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/charts/activity-heatmap.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--balance-chart",
+  "registry": "panelo",
+  "block": "balance-chart",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/charts/balance-chart.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--revenue-chart",
+  "registry": "panelo",
+  "block": "revenue-chart",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/charts/revenue-chart.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--trends-chart",
+  "registry": "panelo",
+  "block": "trends-chart",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/charts/trends-chart.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--contribution-chart",
+  "registry": "panelo",
+  "block": "contribution-chart",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/charts/contribution-chart.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--pie-chart",
+  "registry": "panelo",
+  "block": "pie-chart",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/charts/pie-chart.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--feature-01",
+  "registry": "shadcn-space",
+  "block": "feature-01",
+  "category": "features",
+  "file": "components/shadcn-space/blocks/feature-01/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--feature-02",
+  "registry": "shadcn-space",
+  "block": "feature-02",
+  "category": "features",
+  "file": "components/shadcn-space/blocks/feature-02/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--hero-01",
+  "registry": "shadcn-space",
+  "block": "hero-01",
+  "category": "hero",
+  "file": "components/shadcn-space/blocks/hero-01/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--hero-02",
+  "registry": "shadcn-space",
+  "block": "hero-02",
+  "category": "hero",
+  "file": "components/shadcn-space/blocks/hero-02/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--hero-03",
+  "registry": "shadcn-space",
+  "block": "hero-03",
+  "category": "hero",
+  "file": "components/shadcn-space/blocks/hero-03/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--hero-33",
+  "registry": "shadcn-space",
+  "block": "hero-33",
+  "category": "hero",
+  "file": "components/shadcn-space/blocks/hero-33/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--pricing-01",
+  "registry": "shadcn-space",
+  "block": "pricing-01",
+  "category": "pricing",
+  "file": "components/shadcn-space/blocks/pricing-01/pricing.tsx",
+  "star": true
+ },
+ {
+  "slug": "shadcn-space--pricing-02",
+  "registry": "shadcn-space",
+  "block": "pricing-02",
+  "category": "pricing",
+  "file": "components/shadcn-space/blocks/pricing-02/pricing.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--testimonial-01",
+  "registry": "shadcn-space",
+  "block": "testimonial-01",
+  "category": "testimonials",
+  "file": "components/shadcn-space/blocks/testimonial-01/testimonial.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--testimonial-02",
+  "registry": "shadcn-space",
+  "block": "testimonial-02",
+  "category": "testimonials",
+  "file": "components/shadcn-space/blocks/testimonial-02/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--cta-01",
+  "registry": "shadcn-space",
+  "block": "cta-01",
+  "category": "cta",
+  "file": "components/shadcn-space/blocks/cta-01/cta.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--cta-02",
+  "registry": "shadcn-space",
+  "block": "cta-02",
+  "category": "cta",
+  "file": "components/shadcn-space/blocks/cta-02/cta.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--faq-01",
+  "registry": "shadcn-space",
+  "block": "faq-01",
+  "category": "other",
+  "file": "components/shadcn-space/blocks/faq-01/faq.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--feature-24",
+  "registry": "shadcn-space",
+  "block": "feature-24",
+  "category": "features",
+  "file": "components/shadcn-space/blocks/feature-24/feature.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--feature-28",
+  "registry": "shadcn-space",
+  "block": "feature-28",
+  "category": "features",
+  "file": "components/shadcn-space/blocks/feature-28/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--footer-01",
+  "registry": "shadcn-space",
+  "block": "footer-01",
+  "category": "footer",
+  "file": "components/shadcn-space/blocks/footer-01/footer.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--footer-02",
+  "registry": "shadcn-space",
+  "block": "footer-02",
+  "category": "footer",
+  "file": "components/shadcn-space/blocks/footer-02/footer.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--statistics-01",
+  "registry": "shadcn-space",
+  "block": "statistics-01",
+  "category": "stats",
+  "file": "components/shadcn-space/blocks/statistics-01/statistics.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--statistics-02",
+  "registry": "shadcn-space",
+  "block": "statistics-02",
+  "category": "stats",
+  "file": "components/shadcn-space/blocks/statistics-02/statistics.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--bento-grid-01",
+  "registry": "shadcn-space",
+  "block": "bento-grid-01",
+  "category": "features",
+  "file": "components/shadcn-space/blocks/bento-grid-01/bentogrid.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--bento-grid-03",
+  "registry": "shadcn-space",
+  "block": "bento-grid-03",
+  "category": "features",
+  "file": "components/shadcn-space/blocks/bento-grid-03/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--empty-state-01",
+  "registry": "shadcn-space",
+  "block": "empty-state-01",
+  "category": "stats",
+  "file": "components/shadcn-space/blocks/empty-state-01/empty-state.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--empty-state-02",
+  "registry": "shadcn-space",
+  "block": "empty-state-02",
+  "category": "stats",
+  "file": "components/shadcn-space/blocks/empty-state-02/empty-state.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--empty-state-06",
+  "registry": "shadcn-space",
+  "block": "empty-state-06",
+  "category": "stats",
+  "file": "components/shadcn-space/blocks/empty-state-06/empty-state.tsx",
+  "star": false
+ },
+ {
+  "slug": "shadcn-space--footer-12",
+  "registry": "shadcn-space",
+  "block": "footer-12",
+  "category": "footer",
+  "file": "components/shadcn-space/blocks/footer-12/footer.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--calendars-4",
+  "registry": "panelo",
+  "block": "calendars-4",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/calendars/two/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--sidebars-3",
+  "registry": "panelo",
+  "block": "sidebars-3",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/sidebars/one/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--settings-1",
+  "registry": "panelo",
+  "block": "settings-1",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/settings/one/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--sidebars-4",
+  "registry": "panelo",
+  "block": "sidebars-4",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/sidebars/two/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--login-pages-1",
+  "registry": "panelo",
+  "block": "login-pages-1",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/login-pages/one/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--profile-pages-3",
+  "registry": "panelo",
+  "block": "profile-pages-3",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/profile-pages/three/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--login-pages-2",
+  "registry": "panelo",
+  "block": "login-pages-2",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/login-pages/two/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--profile-pages-1",
+  "registry": "panelo",
+  "block": "profile-pages-1",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/profile-pages/one/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--login-pages-3",
+  "registry": "panelo",
+  "block": "login-pages-3",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/login-pages/three/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--sales-trend",
+  "registry": "panelo",
+  "block": "sales-trend",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/charts/sales-chart.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--stats-1",
+  "registry": "panelo",
+  "block": "stats-1",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/stats/one/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--tables-1",
+  "registry": "panelo",
+  "block": "tables-1",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/tables/one/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--stats-3",
+  "registry": "panelo",
+  "block": "stats-3",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/stats/three/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--stats-2",
+  "registry": "panelo",
+  "block": "stats-2",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/stats/two/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--tables-2",
+  "registry": "panelo",
+  "block": "tables-2",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/tables/two/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--elements-1",
+  "registry": "panelo",
+  "block": "elements-1",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/elements/one/index.tsx",
+  "star": false
+ },
+ {
+  "slug": "panelo--elements-2",
+  "registry": "panelo",
+  "block": "elements-2",
+  "category": "dashboard parts",
+  "file": "components/panelo-ui/blocks/elements/two/index.tsx",
+  "star": false
+ }
+]
